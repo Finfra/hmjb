@@ -8,18 +8,56 @@
  * 현대 음절을 넣는 이유: 훈민정발 출력은 현대 음절(캩)과 첫가끝 묶음(ᄫᅵᅍᅥᆫ)이 섞인다 — 한쪽만 다른 폰트로
  * 그려지면 글자 모양·폭이 갈린다. 라틴(IPA 등)은 넣지 않아 페이지 본문 글꼴을 그대로 쓴다.
  * hmjb Myeongjo 의 첫가끝 조합 위치 결함(2026.12.13 발견)은 fontGen 에서 고침 — 두 벌 모두 사용 가능
+ * 굵기·기울임(Issue34): 패밀리마다 Regular(400/normal)·Bold(700)·Italic(italic) 3벌 — <b>·<i> 가 합성이 아니라 실제 벌로 그려짐.
+ *   Bold+Italic 겹침(<b><i>)은 전용 벌이 없어 브라우저가 Italic 에 합성 굵기를 얹음. 명조 Italic 의 한글은 합성 기울임(원천에 Italic 없음 — 라틴만 진짜 이탤릭)
  * 폰트: fontGen hmjb Gothic·hmjb Myeongjo (SIL OFL 1.1 — 같은 폴더 OFL.txt·FONTLOG.txt 를 함께 배포)
  * local() 은 쓰지 않음 — 설치본과 판이 갈리면 화면이 달라짐. url() 은 이 CSS 파일 기준 상대경로 — CSS 와 폴더 구조째 옮기면 그대로 동작. 다른 출처에서 부르면 CORS 허용 필요.
  */
 @font-face {
   font-family: "hmjb Gothic";
   src: url("hmjbGothic/hmjbGothic-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: "hmjb Gothic";
+  src: url("hmjbGothic/hmjbGothic-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: "hmjb Gothic";
+  src: url("hmjbGothic/hmjbGothic-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
   unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
   font-display: swap;
 }
 @font-face {
   font-family: "hmjb Myeongjo";
   src: url("hmjbMyeongjo/hmjbMyeongjo-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: "hmjb Myeongjo";
+  src: url("hmjbMyeongjo/hmjbMyeongjo-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: "hmjb Myeongjo";
+  src: url("hmjbMyeongjo/hmjbMyeongjo-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
   unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
   font-display: swap;
 }
