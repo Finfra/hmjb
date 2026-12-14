@@ -4,7 +4,8 @@
 
 * 입력은 **IPA**(또는 음절을 `-` 로 나눈 **중간 표기**) — 같은 입력은 항상 같은 출력
 * 영어 **단어**를 IPA 로 찾는 일(발음 사전)은 이 패키지의 범위 밖이다 — 사전에서 IPA 를 얻어 넣는다
-* 규칙 정본: 저장소의 `_doc_arch/훈민정발-발음정의_v2.md` · 동봉한 `rules.json` 은 그 표를 그대로 옮긴 것
+* 규칙 정본: [발음정의 v2](https://github.com/Finfra/hmjb/blob/main/_doc_arch/훈민정발-발음정의_v2.md) · 동봉한 `rules.json` 은 그 표를 그대로 옮긴 것
+* 웹 변환기·문서: https://finfra.github.io/hmjb/ · 저장소: https://github.com/Finfra/hmjb · 화면에 옛 자모를 한 글자로 보려면 [hmjb 글꼴](https://github.com/Finfra/hmjb/releases/latest) 이 필요하다
 
 ## 설치
 

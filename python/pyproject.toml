@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hmjb"
-version = "0.1.0"
+version = "0.1.1"
 description = "훈민정발 — IPA 를 훈민정음 조합형 자모로 바꾸는 결정론 변환기"
 readme = "README.md"
 requires-python = ">=3.9"
