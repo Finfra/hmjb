@@ -49,18 +49,18 @@ tags: [훈민정발, 영어발음, 훈민정음, IPA, 옛한글, 한글]
 
 자세한 장면은 [어디에 좋은가](use-cases.md) 를 본다.
 
-## 설치 (예정)
+## 설치
 
-패키지와 폰트는 공개 준비 중이다. **아래 명령은 등록 뒤에 쓸 수 있다** — 그 전에는 저장소에서 `pip install ./python` 으로 설치하거나 `web/index.html`(웹 변환기)을 열어 쓴다.
+설치 없이 써 보려면 [웹 변환기](https://finfra.github.io/hmjb/) 를 연다 — 영어 단어(33,460단어 사전)나 IPA 를 넣으면 바로 바뀐다.
 
-| 대상                     | 한 줄 (예정)                                            | 상태                                       |
+| 대상                     | 한 줄                                                   | 상태                                       |
 | :----------------------- | :------------------------------------------------------ | :----------------------------------------- |
-| Python 패키지 `hmjb`     | `pip install hmjb`                                      | 패키지 준비 완료(`python/`) — PyPI 등록 전 · 이름 미등록 확인(2026.12.14) |
-| npm 패키지 `hmjb`        | `npm i hmjb`                                            | 패키지 준비 완료(`js/`) — npm 등록 전 · 이름 미등록 확인(2026.12.14) |
+| Python 패키지 `hmjb`     | `pip install hmjb`                                      | ✅ [PyPI](https://pypi.org/project/hmjb/) 공개 (0.1.0) |
+| npm 패키지 `hmjb`        | `npm i hmjb`                                            | 준비 완료(`js/`) — npm 등록 예정 · 그 전에는 `npm i ./js` |
 | AI Agent skill           | 규칙표를 익힌 AI 가 사전 없이 변환                       | 작성 완료 — 별도 저장소로 공개 예정 · 눈가림 평가 40단어 규칙 적용 오류 0 |
 | 폰트 hmjb Gothic·Myeongjo | 설치용 TTF·웹폰트 woff2 묶음(zip)                        | [GitHub Release](https://github.com/Finfra/hmjb/releases/latest) 에서 내려받기 |
 
-패키지가 공개되면 명령줄에서 IPA 를 바로 바꿀 수 있게 할 계획이다. 변환기의 현재 출력은 다음과 같다.
+설치하면 명령줄에서 IPA 를 바로 바꾼다.
 
 ```text
 $ hmjb ˈfɑːðər

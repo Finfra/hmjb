@@ -9,7 +9,7 @@
 ## 설치
 
 ```sh
-pip install hmjb          # 공개 후 (Issue28_1 — 아직 미공개)
+pip install hmjb          # PyPI — https://pypi.org/project/hmjb/
 pip install ./python      # 저장소에서 로컬 설치
 ```
 
