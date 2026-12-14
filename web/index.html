@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>훈민정발 변환기</title>
+<link rel="stylesheet" href="../assets/fonts/hmjb.css">
+<style>
+  :root { --fg: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea; --accent: #0a66c2; --bg: #fff; --soft: #f5f5f7; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --accent: #4ea1ff; --bg: #1c1c1e; --soft: #2c2c2e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  .lead { margin: 0 0 20px; color: var(--muted); }
+  .mode { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; font-size: 14px; }
+  textarea { width: 100%; min-height: 88px; padding: 10px 12px; font-family: inherit; font-size: 17px; line-height: 1.5; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); resize: vertical; }
+  .opts { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin: 10px 0 18px; font-size: 14px; color: var(--muted); }
+  button { font: inherit; font-size: 14px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); color: var(--fg); cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+  th { font-size: 13px; color: var(--muted); font-weight: 500; }
+  td.ipa, td.mid { font-family: "Charis SIL", "Doulos SIL", "Noto Sans", "Segoe UI", "Lucida Grande", sans-serif; color: var(--muted); }
+  td.out { font-size: 30px; line-height: 1.3; }
+  td.err { color: #c62828; font-size: 14px; }
+  td.loan { color: var(--muted); font-size: 15px; }
+  .all { display: flex; gap: 10px; align-items: center; margin-top: 16px; }
+  .all output { flex: 1; font-size: 24px; padding: 8px 12px; background: var(--soft); border-radius: 8px; min-height: 48px; }
+  .dl { margin-top: 32px; font-size: 15px; } .dl h2 { font-size: 18px; margin: 0 0 6px; } .dl a { color: var(--accent); }
+  footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>훈민정발 변환기</h1>
+  <p class="lead">영어 단어나 IPA 를 넣으면 훈민정음 자모로 바꿔 줌 — 정본은 음절을 표기한 IPA, 훈민정발은 그것을 한글로 그린 것.</p>
+
+  <div class="mode" role="radiogroup" aria-label="입력 종류">
+    <label><input type="radio" name="mode" value="word" checked> 영어 단어</label>
+    <label><input type="radio" name="mode" value="ipa"> IPA</label>
+    <label><input type="radio" name="mode" value="mid"> 중간 표기 (음절 구분 IPA)</label>
+  </div>
+  <textarea id="in" spellcheck="false" autocomplete="off" aria-label="입력">father very berry think this vision sheep ship rice lice</textarea>
+  <div class="opts">
+    <label><input type="checkbox" id="stress"> 방점(주강세) 표시 — 정밀표기</label>
+    <label>글꼴 <select id="font"><option value="hmjb">hmjb Gothic</option><option value="hmjb-serif">hmjb Myeongjo</option></select></label>
+    <span id="stat"></span>
+  </div>
+
+  <table>
+    <thead><tr><th>입력</th><th>IPA</th><th>중간 표기</th><th>외래어 표기</th><th>훈민정발</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="all"><output id="all" class="hmjb"></output><button id="copyAll">전체 복사</button></div>
+
+  <section class="dl">
+    <h2>글꼴 내려받기</h2>
+    <p>복사한 훈민정발을 내 컴퓨터의 문서·메모·채팅에서도 한 글자로 보려면 hmjb 글꼴을 설치함.
+      <a id="fontZip" href="../dist/fonts/hmjb-fonts-0.100.zip" download>hmjb-fonts-0.100.zip</a>
+      — hmjb Gothic·Myeongjo TTF(설치용)·woff2(웹 임베드)·설치 안내 · 5.9MB · SIL OFL 1.1</p>
+    <p>웹 페이지에 붙일 때는 <code>&lt;link rel="stylesheet" href="…/hmjb.css"&gt;</code> 한 줄과 <code>class="hmjb"</code> — <a href="../assets/fonts/example.html">임베드 예시</a></p>
+  </section>
+
+  <footer>
+    없는 단어는 IPA 로 넣으면 됨 · 규칙: 발음정의 v2 · 복사한 글자는 hmjb 글꼴이 있는 곳(웹·Office·채팅)에서 그대로 보임<br>
+    영한 발음 사전 33,460단어 — 발음: <a href="https://github.com/cmusphinx/cmudict">CMU Pronouncing Dictionary</a>·Wiktionary·espeak-ng (미국식), 외래어 표기는 외래어 표기법 영어 규정 적용 ·
+    글꼴: hmjb Gothic·Myeongjo (<a href="../assets/fonts/hmjbGothic/OFL.txt">SIL OFL 1.1</a>)
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

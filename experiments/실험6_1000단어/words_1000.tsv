@@ -1,0 +1,1001 @@
+rank	word	arpabet	ipa	mid	hmjb	status
+1	the	DH AH0	ðə	ðə	ᄕᅥ	가능
+2	to	T UW1	tˈu	tu	투	가능
+3	and	AH0 N D	ənd	ənd	언ᄃᆞ	가능
+4	of	AH1 V	ˈʌv	ʌv	어ᇦ	가능
+5	a	AH0	ə	ə	어	가능
+6	in	IH0 N	ɪn	ɪn	인	가능
+7	i	AY1	ˈaɪ	aɪ	아이	가능
+8	is	IH1 Z	ˈɪz	ɪz	이ᇫ	가능
+9	for	F AO1 R	fˈɔr	fɔr	ᅗᅩᇐ	가능
+10	that	DH AE1 T	ðˈæt	ðæt	ᄕᅢᇀ	가능
+11	you	Y UW1	jˈu	ju	유	가능
+12	it	IH1 T	ˈɪt	ɪt	잍	가능
+13	on	AA1 N	ˈɑn	ɑn	안	가능
+14	with	W IH1 DH	wˈɪð	wɪð	위ᇆ	가능
+15	this	DH IH1 S	ðˈɪs	ðɪs	ᄕᅵᆺ	가능
+16	was	W AA1 Z	wˈɑz	wɑz	와ᇫ	가능
+17	be	B IY1	bˈi	bi	비	가능
+18	as	AE1 Z	ˈæz	æz	애ᇫ	가능
+19	are	AA1 R	ˈɑr	ɑr	아ᇐ	가능
+20	have	HH AE1 V	hˈæv	hæv	해ᇦ	가능
+21	at	AE1 T	ˈæt	æt	앹	가능
+22	he	HH IY1	hˈi	hi	히	가능
+23	not	N AA1 T	nˈɑt	nɑt	낱	가능
+24	by	B AY1	bˈaɪ	baɪ	바이	가능
+25	but	B AH1 T	bˈʌt	bʌt	벝	가능
+26	from	F R AH1 M	frˈʌm	frʌm	ᅗᆞᄙᅥᆷ	가능
+27	my	M AY1	mˈaɪ	maɪ	마이	가능
+28	or	AO1 R	ˈɔr	ɔr	오ᇐ	가능
+29	we	W IY1	wˈi	wi	위	가능
+30	an	AE1 N	ˈæn	æn	앤	가능
+31	your	Y AO1 R	jˈɔr	jɔr	요ᇐ	가능
+32	all	AO1 L	ˈɔl	ɔl	올	가능
+33	so	S OW1	sˈoʊ	soʊ	소우	가능
+34	his	HH IH1 Z	hˈɪz	hɪz	히ᇫ	가능
+35	they	DH EY1	ðˈeɪ	ðeɪ	ᄕᅦ이	가능
+36	me	M IY1	mˈi	mi	미	가능
+37	if	IH1 F	ˈɪf	ɪf	이ᇴ	가능
+38	one	W AH1 N	wˈʌn	wʌn	원	가능
+39	can	K AE1 N	kˈæn	kæn	캔	가능
+40	will	W IH1 L	wˈɪl	wɪl	윌	가능
+41	just	JH AH1 S T	ʤˈʌst	ʤʌst	젓ᄐᆞ	가능
+42	like	L AY1 K	lˈaɪk	laɪk	라잌	가능
+43	about	AH0 B AW1 T	əbˈaʊt	ə-ˈbaʊt	어바웉	가능
+44	up	AH1 P	ˈʌp	ʌp	엎	가능
+45	out	AW1 T	ˈaʊt	aʊt	아웉	가능
+46	what	W AH1 T	wˈʌt	wʌt	웥	가능
+47	has	HH AE1 Z	hˈæz	hæz	해ᇫ	가능
+48	when	W EH1 N	wˈen	wen	웬	가능
+49	more	M AO1 R	mˈɔr	mɔr	모ᇐ	가능
+50	do	D UW1	dˈu	du	두	가능
+51	no	N OW1	nˈoʊ	noʊ	노우	가능
+52	were	W ER1	wˈɜr	wɜr	워ᇐ	가능
+53	who	HH UW1	hˈu	hu	후	가능
+54	had	HH AE1 D	hˈæd	hæd	핻	가능
+55	their	DH EH1 R	ðˈer	ðer	ᄕᅦᇐ	가능
+56	there	DH EH1 R	ðˈer	ðer	ᄕᅦᇐ	가능
+57	her	HH ER1	hˈɜr	hɜr	ᄒힻᇐ	가능
+58	which	W IH1 CH	wˈɪʧ	wɪʧ	윛	가능
+59	time	T AY1 M	tˈaɪm	taɪm	타임	가능
+60	get	G EH1 T	gˈet	get	겥	가능
+61	been	B IH1 N	bˈɪn	bɪn	빈	가능
+62	would	W UH1 D	wˈʊd	wʊd	욷	가능
+63	she	SH IY1	ʃˈi	ʃi	ᄻᅵ	가능
+64	new	N UW1	nˈu	nu	누	가능
+65	people	P IY1 P AH0 L	pˈipəl	ˈpi-pəl	피펄	가능
+66	how	HH AW1	hˈaʊ	haʊ	하우	가능
+67	some	S AH1 M	sˈʌm	sʌm	섬	가능
+68	also	AO1 L S OW0	ˈɔlsoʊ	ˈɔl-soʊ	올소우	가능
+69	them	DH EH1 M	ðˈem	ðem	ᄕᅦᆷ	가능
+70	now	N AW1	nˈaʊ	naʊ	나우	가능
+71	other	AH1 DH ER0	ˈʌðər	ˈʌ-ðər	어ᄕᅥᇐ	가능
+72	its	IH1 T S	ˈɪts	ɪts	잍ᄉᆞ	가능
+73	our	AW1 ER0	ˈaʊər	ˈaʊ-ər	아우어ᇐ	가능
+74	than	DH AE1 N	ðˈæn	ðæn	ᄕᅢᆫ	가능
+75	good	G UH1 D	gˈʊd	gʊd	굳	가능
+76	only	OW1 N L IY0	ˈoʊnli	ˈoʊn-li	오운리	가능
+77	after	AE1 F T ER0	ˈæftər	ˈæf-tər	애ᇴ터ᇐ	가능
+78	first	F ER1 S T	fˈɜrst	fɜrst	ᅗힻᇐᄉᆞᄐᆞ	가능
+79	him	HH IH1 M	hˈɪm	hɪm	힘	가능
+80	into	IH1 N T UW0	ˈɪntu	ˈɪn-tu	인투	가능
+81	know	N OW1	nˈoʊ	noʊ	노우	가능
+82	see	S IY1	sˈi	si	시	가능
+83	two	T UW1	tˈu	tu	투	가능
+84	make	M EY1 K	mˈeɪk	meɪk	메잌	가능
+85	over	OW1 V ER0	ˈoʊvər	ˈoʊ-vər	오우ᄫᅥᇐ	가능
+86	think	TH IH1 NG K	θˈɪŋk	θɪŋk	ᅛᅵᆼᄏᆞ	가능
+87	any	EH1 N IY0	ˈeni	ˈe-ni	에니	가능
+88	then	DH EH1 N	ðˈen	ðen	ᄕᅦᆫ	가능
+89	could	K UH1 D	kˈʊd	kʊd	쿧	가능
+90	back	B AE1 K	bˈæk	bæk	뱈	가능
+91	these	DH IY1 Z	ðˈiz	ðiz	ᄕᅵᅀᆞ	가능
+92	us	AH1 S	ˈʌs	ʌs	엇	가능
+93	want	W AA1 N T	wˈɑnt	wɑnt	완ᄐᆞ	가능
+94	because	B IH0 K AO1 Z	bɪkˈɔz	bɪ-ˈkɔz	비코ᇫ	가능
+95	go	G OW1	gˈoʊ	goʊ	고우	가능
+96	well	W EH1 L	wˈel	wel	웰	가능
+97	said	S EH1 D	sˈed	sed	섿	가능
+98	way	W EY1	wˈeɪ	weɪ	웨이	가능
+99	most	M OW1 S T	mˈoʊst	moʊst	모웃ᄐᆞ	가능
+100	much	M AH1 CH	mˈʌʧ	mʌʧ	멏	가능
+101	very	V EH1 R IY0	vˈeri	ˈve-ri	ᄫᅦᄙᅵ	가능
+102	where	W EH1 R	wˈer	wer	웨ᇐ	가능
+103	even	IY1 V IH0 N	ˈivɪn	ˈi-vɪn	이ᄫᅵᆫ	가능
+104	should	SH UH1 D	ʃˈʊd	ʃʊd	ᄻᅮᆮ	가능
+105	may	M EY1	mˈeɪ	meɪ	메이	가능
+106	here	HH IY1 R	hˈir	hir	히ᄙᆞ	가능
+107	need	N IY1 D	nˈid	nid	니ᄃᆞ	가능
+108	really	R IH1 L IY0	rˈɪli	ˈrɪ-li	ᄙᅵ리	가능
+109	did	D IH1 D	dˈɪd	dɪd	딛	가능
+110	right	R AY1 T	rˈaɪt	raɪt	ᄙᅡ잍	가능
+111	work	W ER1 K	wˈɜrk	wɜrk	워ᇐᄏᆞ	가능
+112	year	Y IH1 R	jˈɪr	jɪr	ᅌᅵᇐ	가능
+113	years	Y IH1 R Z	jˈɪrz	jɪrz	ᅌᅵᇐᅀᆞ	가능
+114	being	B IY1 IH0 NG	bˈiɪŋ	ˈbi-ɪŋ	비잉	가능
+115	day	D EY1	dˈeɪ	deɪ	데이	가능
+116	too	T UW1	tˈu	tu	투	가능
+117	going	G OW1 IH0 NG	gˈoʊɪŋ	ˈgoʊ-ɪŋ	고우잉	가능
+118	before	B IH0 F AO1 R	bɪfˈɔr	bɪ-ˈfɔr	비ᅗᅩᇐ	가능
+119	off	AO1 F	ˈɔf	ɔf	오ᇴ	가능
+120	why	W AY1	wˈaɪ	waɪ	와이	가능
+121	made	M EY1 D	mˈeɪd	meɪd	메읻	가능
+122	still	S T IH1 L	stˈɪl	stɪl	ᄉᆞ틸	가능
+123	take	T EY1 K	tˈeɪk	teɪk	테잌	가능
+124	got	G AA1 T	gˈɑt	gɑt	같	가능
+125	many	M EH1 N IY0	mˈeni	ˈme-ni	메니	가능
+126	never	N EH1 V ER0	nˈevər	ˈne-vər	네ᄫᅥᇐ	가능
+127	those	DH OW1 Z	ðˈoʊz	ðoʊz	ᄕᅩ우ᇫ	가능
+128	life	L AY1 F	lˈaɪf	laɪf	라이ᇴ	가능
+129	say	S EY1	sˈeɪ	seɪ	세이	가능
+130	world	W ER1 L D	wˈɜrld	wɜrld	워ᇐᄅᆞᄃᆞ	가능
+131	down	D AW1 N	dˈaʊn	daʊn	다운	가능
+132	great	G R EY1 T	grˈeɪt	greɪt	ᄀᆞᄙᅦ잍	가능
+133	through	TH R UW1	θrˈu	θru	ᅛᆞᄙᅮ	가능
+134	last	L AE1 S T	lˈæst	læst	랫ᄐᆞ	가능
+135	while	W AY1 L	wˈaɪl	waɪl	와일	가능
+136	best	B EH1 S T	bˈest	best	벳ᄐᆞ	가능
+137	such	S AH1 CH	sˈʌʧ	sʌʧ	섳	가능
+138	love	L AH1 V	lˈʌv	lʌv	러ᇦ	가능
+139	man	M AE1 N	mˈæn	mæn	맨	가능
+140	home	HH OW1 M	hˈoʊm	hoʊm	호움	가능
+141	long	L AO1 NG	lˈɔŋ	lɔŋ	롱	가능
+142	look	L UH1 K	lˈʊk	lʊk	뤀	가능
+143	something	S AH1 M TH IH0 NG	sˈʌmθɪŋ	ˈsʌm-θɪŋ	섬ᅛᅵᆼ	가능
+144	use	Y UW1 S	jˈus	jus	유ᄉᆞ	가능
+145	same	S EY1 M	sˈeɪm	seɪm	세임	가능
+146	used	Y UW1 Z D	jˈuzd	juzd	유ᅀᆞᄃᆞ	가능
+147	both	B OW1 TH	bˈoʊθ	boʊθ	보우ᇇ	가능
+148	every	EH1 V ER0 IY0	ˈevəri	ˈe-və-ri	에ᄫᅥᄙᅵ	가능
+149	am	AE1 M	ˈæm	æm	앰	가능
+150	come	K AH1 M	kˈʌm	kʌm	컴	가능
+151	part	P AA1 R T	pˈɑrt	pɑrt	파ᇐᄐᆞ	가능
+152	state	S T EY1 T	stˈeɪt	steɪt	ᄉᆞ테잍	가능
+153	three	TH R IY1	θrˈi	θri	ᅛᆞᄙᅵ	가능
+154	around	ER0 AW1 N D	ərˈaʊnd	ə-ˈraʊnd	어ᄙᅡ운ᄃᆞ	가능
+155	between	B IH0 T W IY1 N	bɪtwˈin	bɪ-ˈtwin	비튀ᄂᆞ	가능
+156	always	AO1 L W EY2 Z	ˈɔlwˌeɪz	ˈɔl-ˌweɪz	올웨이ᇫ	가능
+157	better	B EH1 T ER0	bˈetər	ˈbe-tər	베터ᇐ	가능
+158	find	F AY1 N D	fˈaɪnd	faɪnd	ᅗᅡ인ᄃᆞ	가능
+159	help	HH EH1 L P	hˈelp	help	헬ᄑᆞ	가능
+160	high	HH AY1	hˈaɪ	haɪ	하이	가능
+161	little	L IH1 T AH0 L	lˈɪtəl	ˈlɪ-təl	리털	가능
+162	old	OW1 L D	ˈoʊld	oʊld	오울ᄃᆞ	가능
+163	since	S IH1 N S	sˈɪns	sɪns	신ᄉᆞ	가능
+164	another	AH0 N AH1 DH ER0	ənˈʌðər	ə-ˈnʌ-ðər	어너ᄕᅥᇐ	가능
+165	does	D AH1 Z	dˈʌz	dʌz	더ᇫ	가능
+166	own	OW1 N	ˈoʊn	oʊn	오운	가능
+167	things	TH IH1 NG Z	θˈɪŋz	θɪŋz	ᅛᅵᆼᅀᆞ	가능
+168	under	AH1 N D ER0	ˈʌndər	ˈʌn-dər	언더ᇐ	가능
+169	during	D UH1 R IH0 NG	dˈʊrɪŋ	ˈdʊ-rɪŋ	두ᄙᅵᆼ	가능
+170	game	G EY1 M	gˈeɪm	geɪm	게임	가능
+171	thing	TH IH1 NG	θˈɪŋ	θɪŋ	ᅛᅵᆼ	가능
+172	give	G IH1 V	gˈɪv	gɪv	기ᇦ	가능
+173	house	HH AW1 S	hˈaʊs	haʊs	하웃	가능
+174	place	P L EY1 S	plˈeɪs	pleɪs	ᄑᆞ레잇	가능
+175	school	S K UW1 L	skˈul	skul	ᄉᆞ쿠ᄅᆞ	가능
+176	again	AH0 G EH1 N	əgˈen	ə-ˈgen	어겐	가능
+177	next	N EH1 K S T	nˈekst	nekst	넼ᄉᆞᄐᆞ	가능
+178	each	IY1 CH	ˈiʧ	iʧ	이ᄎᆞ	가능
+179	mr	M IH1 S T ER0	mˈɪstər	ˈmɪ-stər	미ᄉᆞ터ᇐ	가능
+180	without	W IH0 TH AW1 T	wɪθˈaʊt	wɪ-ˈθaʊt	위ᅛᅡ웉	가능
+181	against	AH0 G EH1 N S T	əgˈenst	ə-ˈgenst	어겐ᄉᆞᄐᆞ	가능
+182	end	EH1 N D	ˈend	end	엔ᄃᆞ	가능
+183	found	F AW1 N D	fˈaʊnd	faʊnd	ᅗᅡ운ᄃᆞ	가능
+184	must	M AH1 S T	mˈʌst	mʌst	멋ᄐᆞ	가능
+185	show	SH OW1	ʃˈoʊ	ʃoʊ	ᄻᅩ우	가능
+186	big	B IH1 G	bˈɪg	bɪg	빅	가능
+187	feel	F IY1 L	fˈil	fil	ᅗᅵᄅᆞ	가능
+188	sure	SH UH1 R	ʃˈʊr	ʃʊr	ᄻᅮᇐ	가능
+189	team	T IY1 M	tˈim	tim	티ᄆᆞ	가능
+190	ever	EH1 V ER0	ˈevər	ˈe-vər	에ᄫᅥᇐ	가능
+191	family	F AE1 M AH0 L IY0	fˈæməli	ˈfæ-mə-li	ᅗᅢ머리	가능
+192	keep	K IY1 P	kˈip	kip	키ᄑᆞ	가능
+193	might	M AY1 T	mˈaɪt	maɪt	마잍	가능
+194	please	P L IY1 Z	plˈiz	pliz	ᄑᆞ리ᅀᆞ	가능
+195	put	P UH1 T	pˈʊt	pʊt	풑	가능
+196	money	M AH1 N IY0	mˈʌni	ˈmʌ-ni	머니	가능
+197	free	F R IY1	frˈi	fri	ᅗᆞᄙᅵ	가능
+198	second	S EH1 K AH0 N D	sˈekənd	ˈse-kənd	세컨ᄃᆞ	가능
+199	someone	S AH1 M W AH2 N	sˈʌmwˌʌn	ˈsʌm-ˌwʌn	섬원	가능
+200	away	AH0 W EY1	əwˈeɪ	ə-ˈweɪ	어웨이	가능
+201	left	L EH1 F T	lˈeft	left	레ᇴᄐᆞ	가능
+202	number	N AH1 M B ER0	nˈʌmbər	ˈnʌm-bər	넘버ᇐ	가능
+203	city	S IH1 T IY0	sˈɪti	ˈsɪ-ti	시티	가능
+204	days	D EY1 Z	dˈeɪz	deɪz	데이ᇫ	가능
+205	lot	L AA1 T	lˈɑt	lɑt	랕	가능
+206	name	N EY1 M	nˈeɪm	neɪm	네임	가능
+207	night	N AY1 T	nˈaɪt	naɪt	나잍	가능
+208	play	P L EY1	plˈeɪ	pleɪ	ᄑᆞ레이	가능
+209	until	AH0 N T IH1 L	əntˈɪl	ən-ˈtɪl	언틸	가능
+210	company	K AH1 M P AH0 N IY2	kˈʌmpənˌi	ˈkʌm-pə-ˌni	컴퍼니	가능
+211	doing	D UW1 IH0 NG	dˈuɪŋ	ˈdu-ɪŋ	두잉	가능
+212	few	F Y UW1	fjˈu	fju	ᅗᅲ	가능
+213	let	L EH1 T	lˈet	let	렡	가능
+214	real	R IY1 L	rˈil	ril	ᄙᅵᄅᆞ	가능
+215	called	K AO1 L D	kˈɔld	kɔld	콜ᄃᆞ	가능
+216	different	D IH1 F ER0 AH0 N T	dˈɪfərənt	ˈdɪ-fə-rənt	디ᅗᅥᄙᅥᆫᄐᆞ	가능
+217	having	HH AE1 V IH0 NG	hˈævɪŋ	ˈhæ-vɪŋ	해ᄫᅵᆼ	가능
+218	set	S EH1 T	sˈet	set	셑	가능
+219	thought	TH AO1 T	θˈɔt	θɔt	ᅛᅩᇀ	가능
+220	done	D AH1 N	dˈʌn	dʌn	던	가능
+221	however	HH AW2 EH1 V ER0	hˌaʊˈevər	ˌhaʊ-ˈe-vər	하우에ᄫᅥᇐ	가능
+222	getting	G EH1 T IH0 NG	gˈetɪŋ	ˈge-tɪŋ	게팅	가능
+223	god	G AA1 D	gˈɑd	gɑd	갇	가능
+224	government	G AH1 V ER0 M AH0 N T	gˈʌvərmənt	ˈgʌ-vər-mənt	거ᄫᅥᇐ먼ᄐᆞ	가능
+225	group	G R UW1 P	grˈup	grup	ᄀᆞᄙᅮᄑᆞ	가능
+226	looking	L UH1 K IH0 NG	lˈʊkɪŋ	ˈlʊ-kɪŋ	루킹	가능
+227	public	P AH1 B L IH0 K	pˈʌblɪk	ˈpʌ-blɪk	퍼ᄇᆞ맄	가능
+228	top	T AA1 P	tˈɑp	tɑp	탚	가능
+229	women	W IH1 M AH0 N	wˈɪmən	ˈwɪ-mən	위먼	가능
+230	business	B IH1 Z N AH0 S	bˈɪznəs	ˈbɪz-nəs	비ᇫ넛	가능
+231	care	K EH1 R	kˈer	ker	케ᇐ	가능
+232	start	S T AA1 R T	stˈɑrt	stɑrt	ᄉᆞ타ᇐᄐᆞ	가능
+233	system	S IH1 S T AH0 M	sˈɪstəm	ˈsɪ-stəm	시ᄉᆞ텀	가능
+234	times	T AY1 M Z	tˈaɪmz	taɪmz	타임ᅀᆞ	가능
+235	week	W IY1 K	wˈik	wik	위ᄏᆞ	가능
+236	already	AO0 L R EH1 D IY0	ɔlrˈedi	ɔl-ˈre-di	올ᄙᅦ디	가능
+237	anything	EH1 N IY0 TH IH2 NG	ˈeniθˌɪŋ	ˈe-ni-ˌθɪŋ	에니ᅛᅵᆼ	가능
+238	case	K EY1 S	kˈeɪs	keɪs	케잇	가능
+239	nothing	N AH1 TH IH0 NG	nˈʌθɪŋ	ˈnʌ-θɪŋ	너ᅛᅵᆼ	가능
+240	person	P ER1 S AH0 N	pˈɜrsən	ˈpɜr-sən	ᄑힻᇐ선	가능
+241	today	T AH0 D EY1	tədˈeɪ	tə-ˈdeɪ	터데이	가능
+242	change	CH EY1 N JH	ʧˈeɪnʤ	ʧeɪnʤ	체인ᄌᆞ	가능
+243	enough	IH0 N AH1 F	ɪnˈʌf	ɪ-ˈnʌf	이너ᇴ	가능
+244	everything	EH1 V R IY0 TH IH2 NG	ˈevriθˌɪŋ	ˈe-vri-ˌθɪŋ	에ᄫᆞᄙᅵᅛᅵᆼ	가능
+245	full	F UH1 L	fˈʊl	fʊl	ᅗᅮᆯ	가능
+246	live	L AY1 V	lˈaɪv	laɪv	라이ᇦ	가능
+247	making	M EY1 K IH0 NG	mˈeɪkɪŋ	ˈmeɪ-kɪŋ	메이킹	가능
+248	point	P OY1 N T	pˈɔɪnt	pɔɪnt	포인ᄐᆞ	가능
+249	read	R EH1 D	rˈed	red	ᄙᅦᆮ	가능
+250	told	T OW1 L D	tˈoʊld	toʊld	토울ᄃᆞ	가능
+251	yet	Y EH1 T	jˈet	jet	옡	가능
+252	bad	B AE1 D	bˈæd	bæd	밷	가능
+253	four	F AO1 R	fˈɔr	fɔr	ᅗᅩᇐ	가능
+254	hard	HH AA1 R D	hˈɑrd	hɑrd	하ᇐᄃᆞ	가능
+255	mean	M IY1 N	mˈin	min	미ᄂᆞ	가능
+256	once	W AH1 N S	wˈʌns	wʌns	원ᄉᆞ	가능
+257	support	S AH0 P AO1 R T	səpˈɔrt	sə-ˈpɔrt	서포ᇐᄐᆞ	가능
+258	tell	T EH1 L	tˈel	tel	텔	가능
+259	including	IH2 N K L UW1 D IH0 NG	ˌɪnklˈudɪŋ	ˌɪn-ˈklu-dɪŋ	인ᄏᆞ루딩	가능
+260	music	M Y UW1 Z IH0 K	mjˈuzɪk	ˈmju-zɪk	뮤ᅀᅵᆿ	가능
+261	power	P AW1 ER0	pˈaʊər	ˈpaʊ-ər	파우어ᇐ	가능
+262	seen	S IY1 N	sˈin	sin	시ᄂᆞ	가능
+263	states	S T EY1 T S	stˈeɪts	steɪts	ᄉᆞ테잍ᄉᆞ	가능
+264	stop	S T AA1 P	stˈɑp	stɑp	ᄉᆞ탚	가능
+265	water	W AO1 T ER0	wˈɔtər	ˈwɔ-tər	워터ᇐ	가능
+266	based	B EY1 S T	bˈeɪst	beɪst	베잇ᄐᆞ	가능
+267	believe	B IH0 L IY1 V	bɪlˈiv	bɪ-ˈliv	비리ᄫᆞ	가능
+268	call	K AO1 L	kˈɔl	kɔl	콜	가능
+269	head	HH EH1 D	hˈed	hed	헫	가능
+270	men	M EH1 N	mˈen	men	멘	가능
+271	national	N AE1 SH AH0 N AH0 L	nˈæʃənəl	ˈnæ-ʃə-nəl	내ᄻᅥ널	가능
+272	small	S M AO1 L	smˈɔl	smɔl	ᄉᆞ몰	가능
+273	took	T UH1 K	tˈʊk	tʊk	퉄	가능
+274	white	W AY1 T	wˈaɪt	waɪt	와잍	가능
+275	came	K EY1 M	kˈeɪm	keɪm	케임	가능
+276	far	F AA1 R	fˈɑr	fɑr	ᅗᅡᇐ	가능
+277	job	JH AA1 B	ʤˈɑb	ʤɑb	잡	가능
+278	side	S AY1 D	sˈaɪd	saɪd	사읻	가능
+279	though	DH OW1	ðˈoʊ	ðoʊ	ᄕᅩ우	가능
+280	try	T R AY1	trˈaɪ	traɪ	ᄐᆞᄙᅡ이	가능
+281	went	W EH1 N T	wˈent	went	웬ᄐᆞ	가능
+282	yes	Y EH1 S	jˈes	jes	옛	가능
+283	actually	AE1 K CH UW2 AH0 L IY0	ˈækʧˌuəli	ˈæk-ˌʧu-ə-li	앸추어리	가능
+284	american	AH0 M EH1 R AH0 K AH0 N	əmˈerəkən	ə-ˈme-rə-kən	어메ᄙᅥ컨	가능
+285	later	L EY1 T ER0	lˈeɪtər	ˈleɪ-tər	레이터ᇐ	가능
+286	less	L EH1 S	lˈes	les	렛	가능
+287	line	L AY1 N	lˈaɪn	laɪn	라인	가능
+288	order	AO1 R D ER0	ˈɔrdər	ˈɔr-dər	오ᇐ더ᇐ	가능
+289	party	P AA1 R T IY0	pˈɑrti	ˈpɑr-ti	파ᇐ티	가능
+290	run	R AH1 N	rˈʌn	rʌn	ᄙᅥᆫ	가능
+291	says	S EH1 Z	sˈez	sez	세ᇫ	가능
+292	service	S ER1 V AH0 S	sˈɜrvəs	ˈsɜr-vəs	ᄉힻᇐᄫᅥᆺ	가능
+293	country	K AH1 N T R IY0	kˈʌntri	ˈkʌn-tri	컨ᄐᆞᄙᅵ	가능
+294	open	OW1 P AH0 N	ˈoʊpən	ˈoʊ-pən	오우펀	가능
+295	season	S IY1 Z AH0 N	sˈizən	ˈsi-zən	시ᅀᅥᆫ	가능
+296	shit	SH IH1 T	ʃˈɪt	ʃɪt	ᄻᅵᇀ	가능
+297	thank	TH AE1 NG K	θˈæŋk	θæŋk	ᅛᅢᆼᄏᆞ	가능
+298	children	CH IH1 L D R AH0 N	ʧˈɪldrən	ˈʧɪl-drən	칠ᄃᆞᄙᅥᆫ	가능
+299	everyone	EH1 V R IY0 W AH2 N	ˈevriwˌʌn	ˈe-vri-ˌwʌn	에ᄫᆞᄙᅵ원	가능
+300	general	JH EH1 N ER0 AH0 L	ʤˈenərəl	ˈʤe-nə-rəl	제너ᄙᅥᆯ	가능
+301	trying	T R AY1 IH0 NG	trˈaɪɪŋ	ˈtraɪ-ɪŋ	ᄐᆞᄙᅡ이잉	가능
+302	united	Y UW0 N AY1 T IH0 D	junˈaɪtɪd	ju-ˈnaɪ-tɪd	유나이틷	가능
+303	using	Y UW1 Z IH0 NG	jˈuzɪŋ	ˈju-zɪŋ	유ᅀᅵᆼ	가능
+304	area	EH1 R IY0 AH0	ˈeriə	ˈe-ri-ə	에ᄙᅵ어	가능
+305	black	B L AE1 K	blˈæk	blæk	ᄇᆞ랰	가능
+306	following	F AA1 L OW0 IH0 NG	fˈɑloʊɪŋ	ˈfɑ-loʊ-ɪŋ	ᅗᅡ로우잉	가능
+307	law	L AO1	lˈɔ	lɔ	로	가능
+308	makes	M EY1 K S	mˈeɪks	meɪks	메잌ᄉᆞ	가능
+309	together	T AH0 G EH1 DH ER0	təgˈeðər	tə-ˈge-ðər	터게ᄕᅥᇐ	가능
+310	war	W AO1 R	wˈɔr	wɔr	워ᇐ	가능
+311	whole	HH OW1 L	hˈoʊl	hoʊl	호울	가능
+312	car	K AA1 R	kˈɑr	kɑr	카ᇐ	가능
+313	face	F EY1 S	fˈeɪs	feɪs	ᅗᅦ잇	가능
+314	five	F AY1 V	fˈaɪv	faɪv	ᅗᅡ이ᇦ	가능
+315	kind	K AY1 N D	kˈaɪnd	kaɪnd	카인ᄃᆞ	가능
+316	maybe	M EY1 B IY0	mˈeɪbi	ˈmeɪ-bi	메이비	가능
+317	per	P ER1	pˈɜr	pɜr	ᄑힻᇐ	가능
+318	president	P R EH1 Z AH0 D EH2 N T	prˈezədˌent	ˈpre-zə-ˌdent	ᄑᆞᄙᅦᅀᅥ덴ᄐᆞ	가능
+319	story	S T AO1 R IY0	stˈɔri	ˈstɔ-ri	ᄉᆞ토ᄙᅵ	가능
+320	working	W ER1 K IH0 NG	wˈɜrkɪŋ	ˈwɜr-kɪŋ	워ᇐ킹	가능
+321	course	K AO1 R S	kˈɔrs	kɔrs	코ᇐᄉᆞ	가능
+322	games	G EY1 M Z	gˈeɪmz	geɪmz	게임ᅀᆞ	가능
+323	health	HH EH1 L TH	hˈelθ	helθ	헬ᅛᆞ	가능
+324	hope	HH OW1 P	hˈoʊp	hoʊp	호웊	가능
+325	important	IH2 M P AO1 R T AH0 N T	ˌɪmpˈɔrtənt	ˌɪm-ˈpɔr-tənt	임포ᇐ턴ᄐᆞ	가능
+326	least	L IY1 S T	lˈist	list	리ᄉᆞᄐᆞ	가능
+327	means	M IY1 N Z	mˈinz	minz	미ᄂᆞᅀᆞ	가능
+328	news	N UW1 Z	nˈuz	nuz	누ᅀᆞ	가능
+329	within	W IH0 DH IH1 N	wɪðˈɪn	wɪ-ˈðɪn	위ᄕᅵᆫ	가능
+330	able	EY1 B AH0 L	ˈeɪbəl	ˈeɪ-bəl	에이벌	가능
+331	book	B UH1 K	bˈʊk	bʊk	붘	가능
+332	early	ER1 L IY0	ˈɜrli	ˈɜr-li	ᄋힻᇐ리	가능
+333	friends	F R EH1 N D Z	frˈendz	frendz	ᅗᆞᄙᅦᆫᄃᆞᅀᆞ	가능
+334	information	IH2 N F ER0 M EY1 SH AH0 N	ˌɪnfərmˈeɪʃən	ˌɪn-fər-ˈmeɪ-ʃən	인ᅗᅥᇐ메이ᄻᅥᆫ	가능
+335	local	L OW1 K AH0 L	lˈoʊkəl	ˈloʊ-kəl	로우컬	가능
+336	oh	OW1	ˈoʊ	oʊ	오우	가능
+337	post	P OW1 S T	pˈoʊst	poʊst	포웃ᄐᆞ	가능
+338	thanks	TH AE1 NG K S	θˈæŋks	θæŋks	ᅛᅢᆼᄏᆞᄉᆞ	가능
+339	video	V IH1 D IY0 OW0	vˈɪdioʊ	ˈvɪ-di-oʊ	ᄫᅵ디오우	가능
+340	young	Y AH1 NG	jˈʌŋ	jʌŋ	영	가능
+341	ago	AH0 G OW1	əgˈoʊ	ə-ˈgoʊ	어고우	가능
+342	others	AH1 DH ER0 Z	ˈʌðərz	ˈʌ-ðərz	어ᄕᅥᇐᅀᆞ	가능
+343	social	S OW1 SH AH0 L	sˈoʊʃəl	ˈsoʊ-ʃəl	소우ᄻᅥᆯ	가능
+344	talk	T AO1 K	tˈɔk	tɔk	톸	가능
+345	court	K AO1 R T	kˈɔrt	kɔrt	코ᇐᄐᆞ	가능
+346	fact	F AE1 K T	fˈækt	fækt	ᅗᅢᆿᄐᆞ	가능
+347	given	G IH1 V AH0 N	gˈɪvən	ˈgɪ-vən	기ᄫᅥᆫ	가능
+348	guys	G AY1 Z	gˈaɪz	gaɪz	가이ᇫ	가능
+349	half	HH AE1 F	hˈæf	hæf	해ᇴ	가능
+350	hand	HH AE1 N D	hˈænd	hænd	핸ᄃᆞ	가능
+351	level	L EH1 V AH0 L	lˈevəl	ˈle-vəl	레ᄫᅥᆯ	가능
+352	mind	M AY1 N D	mˈaɪnd	maɪnd	마인ᄃᆞ	가능
+353	often	AO1 F AH0 N	ˈɔfən	ˈɔ-fən	오ᅗᅥᆫ	가능
+354	single	S IH1 NG G AH0 L	sˈɪŋgəl	ˈsɪŋ-gəl	싱걸	가능
+355	become	B IH0 K AH1 M	bɪkˈʌm	bɪ-ˈkʌm	비컴	가능
+356	body	B AA1 D IY0	bˈɑdi	ˈbɑ-di	바디	가능
+357	coming	K AH1 M IH0 NG	kˈʌmɪŋ	ˈkʌ-mɪŋ	커밍	가능
+358	control	K AH0 N T R OW1 L	kəntrˈoʊl	kən-ˈtroʊl	컨ᄐᆞᄙᅩ울	가능
+359	death	D EH1 TH	dˈeθ	deθ	데ᇇ	가능
+360	food	F UW1 D	fˈud	fud	ᅗᅮᄃᆞ	가능
+361	guy	G AY1	gˈaɪ	gaɪ	가이	가능
+362	hours	AW1 ER0 Z	ˈaʊərz	ˈaʊ-ərz	아우어ᇐᅀᆞ	가능
+363	office	AO1 F IH0 S	ˈɔfɪs	ˈɔ-fɪs	오ᅗᅵᆺ	가능
+364	pay	P EY1	pˈeɪ	peɪ	페이	가능
+365	problem	P R AA1 B L AH0 M	prˈɑbləm	ˈprɑ-bləm	ᄑᆞᄙᅡᄇᆞ럼	가능
+366	south	S AW1 TH	sˈaʊθ	saʊθ	사우ᇇ	가능
+367	true	T R UW1	trˈu	tru	ᄐᆞᄙᅮ	가능
+368	almost	AO1 L M OW2 S T	ˈɔlmˌoʊst	ˈɔl-ˌmoʊst	올모웃ᄐᆞ	가능
+369	fuck	F AH1 K	fˈʌk	fʌk	ᅗᅥᆿ	가능
+370	history	HH IH1 S T ER0 IY0	hˈɪstəri	ˈhɪ-stə-ri	히ᄉᆞ터ᄙᅵ	가능
+371	known	N OW1 N	nˈoʊn	noʊn	노운	가능
+372	large	L AA1 R JH	lˈɑrʤ	lɑrʤ	라ᇐᄌᆞ	가능
+373	lost	L AO1 S T	lˈɔst	lɔst	롯ᄐᆞ	가능
+374	research	R IY0 S ER1 CH	risˈɜrʧ	ri-ˈsɜrʧ	ᄙᅵᄉힻᇐᄎᆞ	가능
+375	room	R UW1 M	rˈum	rum	ᄙᅮᄆᆞ	가능
+376	several	S EH1 V R AH0 L	sˈevrəl	ˈse-vrəl	세ᄫᆞᄙᅥᆯ	가능
+377	started	S T AA1 R T IH0 D	stˈɑrtɪd	ˈstɑr-tɪd	ᄉᆞ타ᇐ틷	가능
+378	taking	T EY1 K IH0 NG	tˈeɪkɪŋ	ˈteɪ-kɪŋ	테이킹	가능
+379	university	Y UW2 N AH0 V ER1 S AH0 T IY0	jˌunəvˈɜrsəti	ˌju-nə-ˈvɜr-sə-ti	유너ᄫힻᇐ서티	가능
+380	win	W IH1 N	wˈɪn	wɪn	윈	가능
+381	wrong	R AO1 NG	rˈɔŋ	rɔŋ	ᄙᅩᆼ	가능
+382	along	AH0 L AO1 NG	əlˈɔŋ	ə-ˈlɔŋ	어롱	가능
+383	anyone	EH1 N IY0 W AH2 N	ˈeniwˌʌn	ˈe-ni-ˌwʌn	에니원	가능
+384	else	EH1 L S	ˈels	els	엘ᄉᆞ	가능
+385	girl	G ER1 L	gˈɜrl	gɜrl	ᄀힻᇐᄅᆞ	가능
+386	john	JH AA1 N	ʤˈɑn	ʤɑn	잔	가능
+387	matter	M AE1 T ER0	mˈætər	ˈmæ-tər	매터ᇐ	가능
+388	pretty	P R IH1 T IY0	prˈɪti	ˈprɪ-ti	ᄑᆞᄙᅵ티	가능
+389	remember	R IH0 M EH1 M B ER0	rɪmˈembər	rɪ-ˈmem-bər	ᄙᅵ멤버ᇐ	가능
+390	air	EH1 R	ˈer	er	에ᇐ	가능
+391	bit	B IH1 T	bˈɪt	bɪt	빝	가능
+392	friend	F R EH1 N D	frˈend	frend	ᅗᆞᄙᅦᆫᄃᆞ	가능
+393	hit	HH IH1 T	hˈɪt	hɪt	힡	가능
+394	needs	N IY1 D Z	nˈidz	nidz	니ᄃᆞᅀᆞ	가능
+395	nice	N AY1 S	nˈaɪs	naɪs	나잇	가능
+396	playing	P L EY1 IH0 NG	plˈeɪɪŋ	ˈpleɪ-ɪŋ	ᄑᆞ레이잉	가능
+397	probably	P R AA1 B AH0 B L IY2	prˈɑbəblˌi	ˈprɑ-bə-ˌbli	ᄑᆞᄙᅡ버ᄇᆞ리	가능
+398	saying	S EY1 IH0 NG	sˈeɪɪŋ	ˈseɪ-ɪŋ	세이잉	가능
+399	understand	AH2 N D ER0 S T AE1 N D	ˌʌndərstˈænd	ˌʌn-dər-ˈstænd	언더ᇐᄉᆞ탠ᄃᆞ	가능
+400	yeah	Y AE1	jˈæ	jæ	얘	가능
+401	york	Y AO1 R K	jˈɔrk	jɔrk	요ᇐᄏᆞ	가능
+402	class	K L AE1 S	klˈæs	klæs	ᄏᆞ랫	가능
+403	close	K L OW1 S	klˈoʊs	kloʊs	ᄏᆞ로웃	가능
+404	comes	K AH1 M Z	kˈʌmz	kʌmz	컴ᅀᆞ	가능
+405	idea	AY0 D IY1 AH0	aɪdˈiə	aɪ-ˈdi-ə	아이디어	가능
+406	international	IH2 N T ER0 N AE1 SH AH0 N AH0 L	ˌɪntərnˈæʃənəl	ˌɪn-tər-ˈnæ-ʃə-nəl	인터ᇐ내ᄻᅥ널	가능
+407	looks	L UH1 K S	lˈʊks	lʊks	뤀ᄉᆞ	가능
+408	past	P AE1 S T	pˈæst	pæst	팻ᄐᆞ	가능
+409	possible	P AA1 S AH0 B AH0 L	pˈɑsəbəl	ˈpɑ-sə-bəl	파서벌	가능
+410	wanted	W AO1 N T IH0 D	wˈɔntɪd	ˈwɔn-tɪd	원틷	가능
+411	cause	K AA1 Z	kˈɑz	kɑz	카ᇫ	가능
+412	due	D UW1	dˈu	du	두	가능
+413	happy	HH AE1 P IY0	hˈæpi	ˈhæ-pi	해피	가능
+414	human	HH Y UW1 M AH0 N	hjˈumən	ˈhju-mən	휴먼	가능
+415	members	M EH1 M B ER0 Z	mˈembərz	ˈmem-bərz	멤버ᇐᅀᆞ	가능
+416	months	M AH1 N TH S	mˈʌnθs	mʌnθs	먼ᅛᆞᄉᆞ	가능
+417	move	M UW1 V	mˈuv	muv	무ᄫᆞ	가능
+418	question	K W EH1 S CH AH0 N	kwˈesʧən	ˈkwes-ʧən	퀫천	가능
+419	series	S IH1 R IY0 Z	sˈɪriz	ˈsɪ-riz	시ᄙᅵᅀᆞ	가능
+420	wait	W EY1 T	wˈeɪt	weɪt	웨잍	가능
+421	woman	W UH1 M AH0 N	wˈʊmən	ˈwʊ-mən	우먼	가능
+422	ask	AE1 S K	ˈæsk	æsk	앳ᄏᆞ	가능
+423	community	K AH0 M Y UW1 N AH0 T IY0	kəmjˈunəti	kə-ˈmju-nə-ti	커뮤너티	가능
+424	data	D EY1 T AH0	dˈeɪtə	ˈdeɪ-tə	데이터	가능
+425	late	L EY1 T	lˈeɪt	leɪt	레잍	가능
+426	leave	L IY1 V	lˈiv	liv	리ᄫᆞ	가능
+427	north	N AO1 R TH	nˈɔrθ	nɔrθ	노ᇐᅛᆞ	가능
+428	saw	S AO1	sˈɔ	sɔ	소	가능
+429	special	S P EH1 SH AH0 L	spˈeʃəl	ˈspe-ʃəl	ᄉᆞ페ᄻᅥᆯ	가능
+430	watch	W AA1 CH	wˈɑʧ	wɑʧ	왗	가능
+431	either	IY1 DH ER0	ˈiðər	ˈi-ðər	이ᄕᅥᇐ	가능
+432	fucking	F AH1 K IH0 NG	fˈʌkɪŋ	ˈfʌ-kɪŋ	ᅗᅥ킹	가능
+433	future	F Y UW1 CH ER0	fjˈuʧər	ˈfju-ʧər	ᅗᅲ처ᇐ	가능
+434	light	L AY1 T	lˈaɪt	laɪt	라잍	가능
+435	low	L OW1	lˈoʊ	loʊ	로우	가능
+436	million	M IH1 L Y AH0 N	mˈɪljən	ˈmɪ-ljən	미련	가능
+437	morning	M AO1 R N IH0 NG	mˈɔrnɪŋ	ˈmɔr-nɪŋ	모ᇐ닝	가능
+438	police	P AH0 L IY1 S	pəlˈis	pə-ˈlis	퍼리ᄉᆞ	가능
+439	short	SH AO1 R T	ʃˈɔrt	ʃɔrt	ᄻᅩᇐᄐᆞ	가능
+440	stay	S T EY1	stˈeɪ	steɪ	ᄉᆞ테이	가능
+441	taken	T EY1 K AH0 N	tˈeɪkən	ˈteɪ-kən	테이컨	가능
+442	age	EY1 JH	ˈeɪʤ	eɪʤ	에잊	가능
+443	buy	B AY1	bˈaɪ	baɪ	바이	가능
+444	deal	D IY1 L	dˈil	dil	디ᄅᆞ	가능
+445	rather	R AE1 DH ER0	rˈæðər	ˈræ-ðər	ᄙᅢᄕᅥᇐ	가능
+446	reason	R IY1 Z AH0 N	rˈizən	ˈri-zən	ᄙᅵᅀᅥᆫ	가능
+447	red	R EH1 D	rˈed	red	ᄙᅦᆮ	가능
+448	report	R IY0 P AO1 R T	ripˈɔrt	ri-ˈpɔrt	ᄙᅵ포ᇐᄐᆞ	가능
+449	soon	S UW1 N	sˈun	sun	수ᄂᆞ	가능
+450	third	TH ER1 D	θˈɜrd	θɜrd	ᅛힻᇐᄃᆞ	가능
+451	turn	T ER1 N	tˈɜrn	tɜrn	ᄐힻᇐᄂᆞ	가능
+452	whether	W EH1 DH ER0	wˈeðər	ˈwe-ðər	웨ᄕᅥᇐ	가능
+453	among	AH0 M AH1 NG	əmˈʌŋ	ə-ˈmʌŋ	어멍	가능
+454	check	CH EH1 K	ʧˈek	ʧek	쳌	가능
+455	development	D IH0 V EH1 L AH0 P M AH0 N T	dɪvˈeləpmənt	dɪ-ˈve-ləp-mənt	디ᄫᅦ렆먼ᄐᆞ	가능
+456	form	F AO1 R M	fˈɔrm	fɔrm	ᅗᅩᇐᄆᆞ	가능
+457	further	F ER1 DH ER0	fˈɜrðər	ˈfɜr-ðər	ᅗힻᇐᄕᅥᇐ	가능
+458	heart	HH AA1 R T	hˈɑrt	hɑrt	하ᇐᄐᆞ	가능
+459	minutes	M IH1 N AH0 T S	mˈɪnəts	ˈmɪ-nəts	미넡ᄉᆞ	가능
+460	myself	M AY2 S EH1 L F	mˌaɪsˈelf	ˌmaɪ-ˈself	마이셀ᅗᆞ	가능
+461	services	S ER1 V AH0 S AH0 Z	sˈɜrvəsəz	ˈsɜr-və-səz	ᄉힻᇐᄫᅥ서ᇫ	가능
+462	yourself	Y ER0 S EH1 L F	jərsˈelf	jər-ˈself	여ᇐ셀ᅗᆞ	가능
+463	act	AE1 K T	ˈækt	ækt	앸ᄐᆞ	가능
+464	although	AO2 L DH OW1	ˌɔlðˈoʊ	ˌɔl-ˈðoʊ	올ᄕᅩ우	가능
+465	asked	AE1 S K T	ˈæskt	æskt	앳ᄏᆞᄐᆞ	가능
+466	child	CH AY1 L D	ʧˈaɪld	ʧaɪld	차일ᄃᆞ	가능
+467	fire	F AY1 ER0	fˈaɪər	ˈfaɪ-ər	ᅗᅡ이어ᇐ	가능
+468	fun	F AH1 N	fˈʌn	fʌn	ᅗᅥᆫ	가능
+469	living	L IH1 V IH0 NG	lˈɪvɪŋ	ˈlɪ-vɪŋ	리ᄫᅵᆼ	가능
+470	major	M EY1 JH ER0	mˈeɪʤər	ˈmeɪ-ʤər	메이저ᇐ	가능
+471	media	M IY1 D IY0 AH0	mˈidiə	ˈmi-di-ə	미디어	가능
+472	phone	F OW1 N	fˈoʊn	foʊn	ᅗᅩ운	가능
+473	players	P L EY1 ER0 Z	plˈeɪərz	ˈpleɪ-ərz	ᄑᆞ레이어ᇐᅀᆞ	가능
+474	art	AA1 R T	ˈɑrt	ɑrt	아ᇐᄐᆞ	가능
+475	behind	B IH0 HH AY1 N D	bɪhˈaɪnd	bɪ-ˈhaɪnd	비하인ᄃᆞ	가능
+476	building	B IH1 L D IH0 NG	bˈɪldɪŋ	ˈbɪl-dɪŋ	빌딩	가능
+477	easy	IY1 Z IY0	ˈizi	ˈi-zi	이ᅀᅵ	가능
+478	gonna	G AA1 N AH0	gˈɑnə	ˈgɑ-nə	가너	가능
+479	market	M AA1 R K AH0 T	mˈɑrkət	ˈmɑr-kət	마ᇐ컽	가능
+480	near	N IH1 R	nˈɪr	nɪr	니ᇐ	가능
+481	non	N AA1 N	nˈɑn	nɑn	난	가능
+482	plan	P L AE1 N	plˈæn	plæn	ᄑᆞ랜	가능
+483	political	P AH0 L IH1 T AH0 K AH0 L	pəlˈɪtəkəl	pə-ˈlɪ-tə-kəl	퍼리터컬	가능
+484	quite	K W AY1 T	kwˈaɪt	kwaɪt	콰잍	가능
+485	six	S IH1 K S	sˈɪks	sɪks	싴ᄉᆞ	가능
+486	talking	T AO1 K IH0 NG	tˈɔkɪŋ	ˈtɔ-kɪŋ	토킹	가능
+487	west	W EH1 S T	wˈest	west	웻ᄐᆞ	가능
+488	works	W ER1 K S	wˈɜrks	wɜrks	워ᇐᄏᆞᄉᆞ	가능
+489	according	AH0 K AO1 R D IH0 NG	əkˈɔrdɪŋ	ə-ˈkɔr-dɪŋ	어코ᇐ딩	가능
+490	available	AH0 V EY1 L AH0 B AH0 L	əvˈeɪləbəl	ə-ˈveɪ-lə-bəl	어ᄫᅦ이러벌	가능
+491	education	EH2 JH AH0 K EY1 SH AH0 N	ˌeʤəkˈeɪʃən	ˌe-ʤə-ˈkeɪ-ʃən	에저케이ᄻᅥᆫ	가능
+492	final	F AY1 N AH0 L	fˈaɪnəl	ˈfaɪ-nəl	ᅗᅡ이널	가능
+493	former	F AO1 R M ER0	fˈɔrmər	ˈfɔr-mər	ᅗᅩᇐ머ᇐ	가능
+494	front	F R AH1 N T	frˈʌnt	frʌnt	ᅗᆞᄙᅥᆫᄐᆞ	가능
+495	kids	K IH1 D Z	kˈɪdz	kɪdz	킫ᅀᆞ	가능
+496	list	L IH1 S T	lˈɪst	lɪst	릿ᄐᆞ	가능
+497	ready	R EH1 D IY0	rˈedi	ˈre-di	ᄙᅦ디	가능
+498	sometimes	S AH0 M T AY1 M Z	səmtˈaɪmz	səm-ˈtaɪmz	섬타임ᅀᆞ	가능
+499	son	S AH1 N	sˈʌn	sʌn	선	가능
+500	street	S T R IY1 T	strˈit	strit	ᄉᆞᄐᆞᄙᅵᄐᆞ	가능
+501	bring	B R IH1 NG	brˈɪŋ	brɪŋ	ᄇᆞᄙᅵᆼ	가능
+502	college	K AA1 L IH0 JH	kˈɑlɪʤ	ˈkɑ-lɪʤ	카맂	가능
+503	current	K ER1 AH0 N T	kˈɜrənt	ˈkɜ-rənt	ᄏힻᄙᅥᆫᄐᆞ	가능
+504	example	IH0 G Z AE1 M P AH0 L	ɪgzˈæmpəl	ɪg-ˈzæm-pəl	익ᅀᅢᆷ펄	가능
+505	experience	IH0 K S P IH1 R IY0 AH0 N S	ɪkspˈɪriəns	ɪk-ˈspɪ-ri-əns	잌ᄉᆞ피ᄙᅵ언ᄉᆞ	가능
+506	heard	HH ER1 D	hˈɜrd	hɜrd	ᄒힻᇐᄃᆞ	가능
+507	london	L AH1 N D AH0 N	lˈʌndən	ˈlʌn-dən	런던	가능
+508	meet	M IY1 T	mˈit	mit	미ᄐᆞ	가능
+509	program	P R OW1 G R AE2 M	prˈoʊgrˌæm	ˈproʊ-ˌgræm	ᄑᆞᄙᅩ우ᄀᆞᄙᅢᆷ	가능
+510	type	T AY1 P	tˈaɪp	taɪp	타잎	가능
+511	baby	B EY1 B IY0	bˈeɪbi	ˈbeɪ-bi	베이비	가능
+512	chance	CH AE1 N S	ʧˈæns	ʧæns	챈ᄉᆞ	가능
+513	father	F AA1 DH ER0	fˈɑðər	ˈfɑ-ðər	ᅗᅡᄕᅥᇐ	가능
+514	march	M AA1 R CH	mˈɑrʧ	mɑrʧ	마ᇐᄎᆞ	가능
+515	process	P R AA1 S EH2 S	prˈɑsˌes	ˈprɑ-ˌses	ᄑᆞᄙᅡ셋	가능
+516	song	S AO1 NG	sˈɔŋ	sɔŋ	송	가능
+517	study	S T AH1 D IY0	stˈʌdi	ˈstʌ-di	ᄉᆞ터디	가능
+518	word	W ER1 D	wˈɜrd	wɜrd	워ᇐᄃᆞ	가능
+519	across	AH0 K R AO1 S	əkrˈɔs	ə-ˈkrɔs	어ᄏᆞᄙᅩᆺ	가능
+520	action	AE1 K SH AH0 N	ˈækʃən	ˈæk-ʃən	앸ᄻᅥᆫ	가능
+521	clear	K L IH1 R	klˈɪr	klɪr	ᄏᆞ리ᇐ	가능
+522	gave	G EY1 V	gˈeɪv	geɪv	게이ᇦ	가능
+523	gets	G EH1 T S	gˈets	gets	겥ᄉᆞ	가능
+524	himself	HH IH0 M S EH1 L F	hɪmsˈelf	hɪm-ˈself	힘셀ᅗᆞ	가능
+525	month	M AH1 N TH	mˈʌnθ	mʌnθ	먼ᅛᆞ	가능
+526	outside	AW1 T S AY1 D	ˈaʊtsˈaɪd	ˈaʊt-ˈsaɪd	아웉사읻	가능
+527	self	S EH1 L F	sˈelf	self	셀ᅗᆞ	가능
+528	students	S T UW1 D AH0 N T S	stˈudənts	ˈstu-dənts	ᄉᆞ투던ᄐᆞᄉᆞ	가능
+529	words	W ER1 D Z	wˈɜrdz	wɜrdz	워ᇐᄃᆞᅀᆞ	가능
+530	board	B AO1 R D	bˈɔrd	bɔrd	보ᇐᄃᆞ	가능
+531	cost	K AA1 S T	kˈɑst	kɑst	캇ᄐᆞ	가능
+532	cut	K AH1 T	kˈʌt	kʌt	컽	가능
+533	dr	D R AY1 V	drˈaɪv	draɪv	ᄃᆞᄙᅡ이ᇦ	가능
+534	field	F IY1 L D	fˈild	fild	ᅗᅵᄅᆞᄃᆞ	가능
+535	held	HH EH1 L D	hˈeld	held	헬ᄃᆞ	가능
+536	instead	IH2 N S T EH1 D	ˌɪnstˈed	ˌɪn-ˈsted	인ᄉᆞ텓	가능
+537	main	M EY1 N	mˈeɪn	meɪn	메인	가능
+538	moment	M OW1 M AH0 N T	mˈoʊmənt	ˈmoʊ-mənt	모우먼ᄐᆞ	가능
+539	mother	M AH1 DH ER0	mˈʌðər	ˈmʌ-ðər	머ᄕᅥᇐ	가능
+540	road	R OW1 D	rˈoʊd	roʊd	ᄙᅩ욷	가능
+541	seems	S IY1 M Z	sˈimz	simz	시ᄆᆞᅀᆞ	가능
+542	thinking	TH IH1 NG K IH0 NG	θˈɪŋkɪŋ	ˈθɪŋ-kɪŋ	ᅛᅵᆼ킹	가능
+543	town	T AW1 N	tˈaʊn	taʊn	타운	가능
+544	wants	W AA1 N T S	wˈɑnts	wɑnts	완ᄐᆞᄉᆞ	가능
+545	de	D IY1	dˈi	di	디	가능
+546	department	D IH0 P AA1 R T M AH0 N T	dɪpˈɑrtmənt	dɪ-ˈpɑrt-mənt	디파ᇐᄐᆞ먼ᄐᆞ	가능
+547	energy	EH1 N ER0 JH IY0	ˈenərʤi	ˈe-nər-ʤi	에너ᇐ지	가능
+548	fight	F AY1 T	fˈaɪt	faɪt	ᅗᅡ잍	가능
+549	fine	F AY1 N	fˈaɪn	faɪn	ᅗᅡ인	가능
+550	force	F AO1 R S	fˈɔrs	fɔrs	ᅗᅩᇐᄉᆞ	가능
+551	hear	HH IY1 R	hˈir	hir	히ᄙᆞ	가능
+552	issue	IH1 SH UW0	ˈɪʃu	ˈɪ-ʃu	이ᄻᅮ	가능
+553	played	P L EY1 D	plˈeɪd	pleɪd	ᄑᆞ레읻	가능
+554	points	P OY1 N T S	pˈɔɪnts	pɔɪnts	포인ᄐᆞᄉᆞ	가능
+555	price	P R AY1 S	prˈaɪs	praɪs	ᄑᆞᄙᅡ잇	가능
+556	re	R EY1	rˈeɪ	reɪ	ᄙᅦ이	가능
+557	rest	R EH1 S T	rˈest	rest	ᄙᅦᆺᄐᆞ	가능
+558	results	R IH0 Z AH1 L T S	rɪzˈʌlts	rɪ-ˈzʌlts	ᄙᅵᅀᅥᆯᄐᆞᄉᆞ	가능
+559	running	R AH1 N IH0 NG	rˈʌnɪŋ	ˈrʌ-nɪŋ	ᄙᅥ닝	가능
+560	shows	SH OW1 Z	ʃˈoʊz	ʃoʊz	ᄻᅩ우ᇫ	가능
+561	space	S P EY1 S	spˈeɪs	speɪs	ᄉᆞ페잇	가능
+562	summer	S AH1 M ER0	sˈʌmər	ˈsʌ-mər	서머ᇐ	가능
+563	term	T ER1 M	tˈɜrm	tɜrm	ᄐힻᇐᄆᆞ	가능
+564	wife	W AY1 F	wˈaɪf	waɪf	와이ᇴ	가능
+565	america	AH0 M EH1 R AH0 K AH0	əmˈerəkə	ə-ˈme-rə-kə	어메ᄙᅥ커	가능
+566	beautiful	B Y UW1 T AH0 F AH0 L	bjˈutəfəl	ˈbju-tə-fəl	뷰터ᅗᅥᆯ	가능
+567	date	D EY1 T	dˈeɪt	deɪt	데잍	가능
+568	goes	G OW1 Z	gˈoʊz	goʊz	고우ᇫ	가능
+569	killed	K IH1 L D	kˈɪld	kɪld	킬ᄃᆞ	가능
+570	land	L AE1 N D	lˈænd	lænd	랜ᄃᆞ	가능
+571	miss	M IH1 S	mˈɪs	mɪs	밋	가능
+572	project	P R AA1 JH EH0 K T	prˈɑʤekt	ˈprɑ-ʤekt	ᄑᆞᄙᅡ젴ᄐᆞ	가능
+573	sex	S EH1 K S	sˈeks	seks	셐ᄉᆞ	가능
+574	shot	SH AA1 T	ʃˈɑt	ʃɑt	ᄻᅡᇀ	가능
+575	site	S AY1 T	sˈaɪt	saɪt	사잍	가능
+576	strong	S T R AO1 NG	strˈɔŋ	strɔŋ	ᄉᆞᄐᆞᄙᅩᆼ	가능
+577	account	AH0 K AW1 N T	əkˈaʊnt	ə-ˈkaʊnt	어카운ᄐᆞ	가능
+578	co	K OW1	kˈoʊ	koʊ	코우	가능
+579	especially	AH0 S P EH1 SH L IY0	əspˈeʃli	ə-ˈspeʃ-li	어ᄉᆞ페ퟲ리	가능
+580	eyes	AY1 Z	ˈaɪz	aɪz	아이ᇫ	가능
+581	include	IH2 N K L UW1 D	ˌɪnklˈud	ˌɪn-ˈklud	인ᄏᆞ루ᄃᆞ	가능
+582	june	JH UW1 N	ʤˈun	ʤun	주ᄂᆞ	가능
+583	parents	P EH1 R AH0 N T S	pˈerənts	ˈpe-rənts	페ᄙᅥᆫᄐᆞᄉᆞ	가능
+584	period	P IH1 R IY0 AH0 D	pˈɪriəd	ˈpɪ-ri-əd	피ᄙᅵ얻	가능
+585	position	P AH0 Z IH1 SH AH0 N	pəzˈɪʃən	pə-ˈzɪ-ʃən	퍼ᅀᅵᄻᅥᆫ	가능
+586	record	R AH0 K AO1 R D	rəkˈɔrd	rə-ˈkɔrd	ᄙᅥ코ᇐᄃᆞ	가능
+587	similar	S IH1 M AH0 L ER0	sˈɪmələr	ˈsɪ-mə-lər	시머러ᇐ	가능
+588	total	T OW1 T AH0 L	tˈoʊtəl	ˈtoʊ-təl	토우털	가능
+589	above	AH0 B AH1 V	əbˈʌv	ə-ˈbʌv	어버ᇦ	가능
+590	club	K L AH1 B	klˈʌb	klʌb	ᄏᆞ럽	가능
+591	common	K AA1 M AH0 N	kˈɑmən	ˈkɑ-mən	카먼	가능
+592	died	D AY1 D	dˈaɪd	daɪd	다읻	가능
+593	film	F IH1 L M	fˈɪlm	fɪlm	ᅗᅵᆯᄆᆞ	가능
+594	happened	HH AE1 P AH0 N D	hˈæpənd	ˈhæ-pənd	해펀ᄃᆞ	가능
+595	knew	N UW1	nˈu	nu	누	가능
+596	lead	L EH1 D	lˈed	led	렏	가능
+597	likely	L AY1 K L IY0	lˈaɪkli	ˈlaɪ-kli	라이ᄏᆞ리	가능
+598	military	M IH1 L AH0 T EH2 R IY0	mˈɪlətˌeri	ˈmɪ-lə-ˌte-ri	미러테ᄙᅵ	가능
+599	perfect	P ER0 F EH1 K T	pərfˈekt	pər-ˈfekt	퍼ᇐᅗᅦᆿᄐᆞ	가능
+600	personal	P ER1 S IH0 N AH0 L	pˈɜrsɪnəl	ˈpɜr-sɪ-nəl	ᄑힻᇐ시널	가능
+601	security	S IH0 K Y UH1 R AH0 T IY0	sɪkjˈʊrəti	sɪ-ˈkjʊ-rə-ti	시큐ᄙᅥ티	가능
+602	share	SH EH1 R	ʃˈer	ʃer	ᄻᅦᇐ	가능
+603	st	S T R IY1 T	strˈit	strit	ᄉᆞᄐᆞᄙᅵᄐᆞ	가능
+604	tv	T IY1 V IY1	tˈivˈi	ˈti-ˈvi	티ᄫᅵ	가능
+605	won	W AH1 N	wˈʌn	wʌn	원	가능
+606	april	EY1 P R AH0 L	ˈeɪprəl	ˈeɪ-prəl	에이ᄑᆞᄙᅥᆯ	가능
+607	center	S EH1 N T ER0	sˈentər	ˈsen-tər	센터ᇐ	가능
+608	county	K AW1 N T IY0	kˈaʊnti	ˈkaʊn-ti	카운티	가능
+609	couple	K AH1 P AH0 L	kˈʌpəl	ˈkʌ-pəl	커펄	가능
+610	dead	D EH1 D	dˈed	ded	덷	가능
+611	english	IH1 NG G L IH0 SH	ˈɪŋglɪʃ	ˈɪŋ-glɪʃ	잉ᄀᆞ리ퟲ	가능
+612	happen	HH AE1 P AH0 N	hˈæpən	ˈhæ-pən	해펀	가능
+613	hold	HH OW1 L D	hˈoʊld	hoʊld	호울ᄃᆞ	가능
+614	industry	IH1 N D AH0 S T R IY0	ˈɪndəstri	ˈɪn-də-stri	인더ᄉᆞᄐᆞᄙᅵ	가능
+615	inside	IH2 N S AY1 D	ˌɪnsˈaɪd	ˌɪn-ˈsaɪd	인사읻	가능
+616	issues	IH1 SH UW0 Z	ˈɪʃuz	ˈɪ-ʃuz	이ᄻᅮᅀᆞ	가능
+617	online	AO1 N L AY2 N	ˈɔnlˌaɪn	ˈɔn-ˌlaɪn	온라인	가능
+618	player	P L EY1 ER0	plˈeɪər	ˈpleɪ-ər	ᄑᆞ레이어ᇐ	가능
+619	private	P R AY1 V AH0 T	prˈaɪvət	ˈpraɪ-vət	ᄑᆞᄙᅡ이ᄫᅥᇀ	가능
+620	problems	P R AA1 B L AH0 M Z	prˈɑbləmz	ˈprɑ-bləmz	ᄑᆞᄙᅡᄇᆞ럼ᅀᆞ	가능
+621	return	R IH0 T ER1 N	rɪtˈɜrn	rɪ-ˈtɜrn	ᄙᅵᄐힻᇐᄂᆞ	가능
+622	rights	R AY1 T S	rˈaɪts	raɪts	ᄙᅡ잍ᄉᆞ	가능
+623	sense	S EH1 N S	sˈens	sens	센ᄉᆞ	가능
+624	star	S T AA1 R	stˈɑr	stɑr	ᄉᆞ타ᇐ	가능
+625	test	T EH1 S T	tˈest	test	텟ᄐᆞ	가능
+626	view	V Y UW1	vjˈu	vju	ᄫᅲ	가능
+627	weeks	W IY1 K S	wˈiks	wiks	위ᄏᆞᄉᆞ	가능
+628	break	B R EY1 K	brˈeɪk	breɪk	ᄇᆞᄙᅦ잌	가능
+629	british	B R IH1 T IH0 SH	brˈɪtɪʃ	ˈbrɪ-tɪʃ	ᄇᆞᄙᅵ티ퟲ	가능
+630	companies	K AH1 M P AH0 N IY2 Z	kˈʌmpənˌiz	ˈkʌm-pə-ˌniz	컴퍼니ᅀᆞ	가능
+631	event	IH0 V EH1 N T	ɪvˈent	ɪ-ˈvent	이ᄫᅦᆫᄐᆞ	가능
+632	higher	HH AY1 ER0	hˈaɪər	ˈhaɪ-ər	하이어ᇐ	가능
+633	hour	AW1 ER0	ˈaʊər	ˈaʊ-ər	아우어ᇐ	가능
+634	member	M EH1 M B ER0	mˈembər	ˈmem-bər	멤버ᇐ	가능
+635	middle	M IH1 D AH0 L	mˈɪdəl	ˈmɪ-dəl	미덜	가능
+636	needed	N IY1 D AH0 D	nˈidəd	ˈni-dəd	니덛	가능
+637	present	P R EH1 Z AH0 N T	prˈezənt	ˈpre-zənt	ᄑᆞᄙᅦᅀᅥᆫᄐᆞ	가능
+638	result	R IH0 Z AH1 L T	rɪzˈʌlt	rɪ-ˈzʌlt	ᄙᅵᅀᅥᆯᄐᆞ	가능
+639	sorry	S AA1 R IY0	sˈɑri	ˈsɑ-ri	사ᄙᅵ	가능
+640	takes	T EY1 K S	tˈeɪks	teɪks	테잌ᄉᆞ	가능
+641	training	T R EY1 N IH0 NG	trˈeɪnɪŋ	ˈtreɪ-nɪŋ	ᄐᆞᄙᅦ이닝	가능
+642	wish	W IH1 SH	wˈɪʃ	wɪʃ	위ퟲ	가능
+643	answer	AE1 N S ER0	ˈænsər	ˈæn-sər	앤서ᇐ	가능
+644	boy	B OY1	bˈɔɪ	bɔɪ	보이	가능
+645	design	D IH0 Z AY1 N	dɪzˈaɪn	dɪ-ˈzaɪn	디ᅀᅡ인	가능
+646	finally	F AY1 N AH0 L IY0	fˈaɪnəli	ˈfaɪ-nə-li	ᅗᅡ이너리	가능
+647	girls	G ER1 L Z	gˈɜrlz	gɜrlz	ᄀힻᇐᄅᆞᅀᆞ	가능
+648	gold	G OW1 L D	gˈoʊld	goʊld	고울ᄃᆞ	가능
+649	gone	G AO1 N	gˈɔn	gɔn	곤	가능
+650	guess	G EH1 S	gˈes	ges	겟	가능
+651	interest	IH1 N T R AH0 S T	ˈɪntrəst	ˈɪn-trəst	인ᄐᆞᄙᅥᆺᄐᆞ	가능
+652	july	JH UW2 L AY1	ʤˌulˈaɪ	ˌʤu-ˈlaɪ	주라이	가능
+653	king	K IH1 NG	kˈɪŋ	kɪŋ	킹	가능
+654	learn	L ER1 N	lˈɜrn	lɜrn	ᄅힻᇐᄂᆞ	가능
+655	policy	P AA1 L AH0 S IY0	pˈɑləsi	ˈpɑ-lə-si	파러시	가능
+656	society	S AH0 S AY1 AH0 T IY0	səsˈaɪəti	sə-ˈsaɪ-ə-ti	서사이어티	가능
+657	added	AE1 D AH0 D	ˈædəd	ˈæ-dəd	애덛	가능
+658	al	AE1 L	ˈæl	æl	앨	가능
+659	alone	AH0 L OW1 N	əlˈoʊn	ə-ˈloʊn	어로운	가능
+660	average	AE1 V ER0 IH0 JH	ˈævərɪʤ	ˈæ-və-rɪʤ	애ᄫᅥᄙᅵᆽ	가능
+661	bank	B AE1 NG K	bˈæŋk	bæŋk	뱅ᄏᆞ	가능
+662	brought	B R AO1 T	brˈɔt	brɔt	ᄇᆞᄙᅩᇀ	가능
+663	certain	S ER1 T AH0 N	sˈɜrtən	ˈsɜr-tən	ᄉힻᇐ턴	가능
+664	church	CH ER1 CH	ʧˈɜrʧ	ʧɜrʧ	ᄎힻᇐᄎᆞ	가능
+665	east	IY1 S T	ˈist	ist	이ᄉᆞᄐᆞ	가능
+666	hands	HH AE1 N D Z	hˈændz	hændz	핸ᄃᆞᅀᆞ	가능
+667	hot	HH AA1 T	hˈɑt	hɑt	핱	가능
+668	longer	L AO1 NG G ER0	lˈɔŋgər	ˈlɔŋ-gər	롱거ᇐ	가능
+669	medical	M EH1 D AH0 K AH0 L	mˈedəkəl	ˈme-də-kəl	메더컬	가능
+670	movie	M UW1 V IY0	mˈuvi	ˈmu-vi	무ᄫᅵ	가능
+671	original	ER0 IH1 JH AH0 N AH0 L	ərˈɪʤənəl	ə-ˈrɪ-ʤə-nəl	어ᄙᅵ저널	가능
+672	park	P AA1 R K	pˈɑrk	pɑrk	파ᇐᄏᆞ	가능
+673	performance	P ER0 F AO1 R M AH0 N S	pərfˈɔrməns	pər-ˈfɔr-məns	퍼ᇐᅗᅩᇐ먼ᄉᆞ	가능
+674	press	P R EH1 S	prˈes	pres	ᄑᆞᄙᅦᆺ	가능
+675	received	R AH0 S IY1 V D	rəsˈivd	rə-ˈsivd	ᄙᅥ시ᄫᆞᄃᆞ	가능
+676	role	R OW1 L	rˈoʊl	roʊl	ᄙᅩ울	가능
+677	sent	S EH1 N T	sˈent	sent	센ᄐᆞ	가능
+678	themselves	DH EH0 M S EH1 L V Z	ðemsˈelvz	ðem-ˈselvz	ᄕᅦᆷ셀ᄫᆞᅀᆞ	가능
+679	tried	T R AY1 D	trˈaɪd	traɪd	ᄐᆞᄙᅡ읻	가능
+680	worked	W ER1 K T	wˈɜrkt	wɜrkt	워ᇐᄏᆞᄐᆞ	가능
+681	worth	W ER1 TH	wˈɜrθ	wɜrθ	워ᇐᅛᆞ	가능
+682	areas	EH1 R IY0 AH0 Z	ˈeriəz	ˈe-ri-əz	에ᄙᅵ어ᇫ	가능
+683	became	B IH0 K EY1 M	bɪkˈeɪm	bɪ-ˈkeɪm	비케임	가능
+684	bill	B IH1 L	bˈɪl	bɪl	빌	가능
+685	books	B UH1 K S	bˈʊks	bʊks	붘ᄉᆞ	가능
+686	cool	K UW1 L	kˈul	kul	쿠ᄅᆞ	가능
+687	director	D ER0 EH1 K T ER0	dərˈektər	də-ˈrek-tər	더ᄙᅦᆿ터ᇐ	가능
+688	exactly	IH0 G Z AE1 K T L IY0	ɪgzˈæktli	ɪg-ˈzækt-li	익ᅀᅢᆿᄐᆞ리	가능
+689	giving	G IH1 V IH0 NG	gˈɪvɪŋ	ˈgɪ-vɪŋ	기ᄫᅵᆼ	가능
+690	ground	G R AW1 N D	grˈaʊnd	graʊnd	ᄀᆞᄙᅡ운ᄃᆞ	가능
+691	meeting	M IY1 T IH0 NG	mˈitɪŋ	ˈmi-tɪŋ	미팅	가능
+692	provide	P R AH0 V AY1 D	prəvˈaɪd	prə-ˈvaɪd	ᄑᆞᄙᅥᄫᅡ읻	가능
+693	questions	K W EH1 S CH AH0 N Z	kwˈesʧənz	ˈkwes-ʧənz	퀫천ᅀᆞ	가능
+694	relationship	R IY0 L EY1 SH AH0 N SH IH2 P	rilˈeɪʃənʃˌɪp	ri-ˈleɪ-ʃən-ˌʃɪp	ᄙᅵ레이ᄻᅥᆫᄻᅵᇁ	가능
+695	september	S EH0 P T EH1 M B ER0	septˈembər	sep-ˈtem-bər	셒템버ᇐ	가능
+696	sound	S AW1 N D	sˈaʊnd	saʊnd	사운ᄃᆞ	가능
+697	source	S AO1 R S	sˈɔrs	sɔrs	소ᇐᄉᆞ	가능
+698	usually	Y UW1 ZH AH0 W AH0 L IY0	jˈuʒəwəli	ˈju-ʒə-wə-li	유ᅍᅥ워리	가능
+699	value	V AE1 L Y UW0	vˈælju	ˈvæ-lju	ᄫᅢ류	가능
+700	evidence	EH1 V AH0 D AH0 N S	ˈevədəns	ˈe-və-dəns	에ᄫᅥ던ᄉᆞ	가능
+701	follow	F AA1 L OW0	fˈɑloʊ	ˈfɑ-loʊ	ᅗᅡ로우	가능
+702	lives	L IH1 V Z	lˈɪvz	lɪvz	리ᇦᅀᆞ	가능
+703	official	AH0 F IH1 SH AH0 L	əfˈɪʃəl	ə-ˈfɪ-ʃəl	어ᅗᅵᄻᅥᆯ	가능
+704	ok	OW1 K EY1	ˈoʊkˈeɪ	ˈoʊ-ˈkeɪ	오우케이	가능
+705	production	P R AH0 D AH1 K SH AH0 N	prədˈʌkʃən	prə-ˈdʌk-ʃən	ᄑᆞᄙᅥ덬ᄻᅥᆫ	가능
+706	rate	R EY1 T	rˈeɪt	reɪt	ᄙᅦ잍	가능
+707	reading	R IY1 D IH0 NG	rˈidɪŋ	ˈri-dɪŋ	ᄙᅵ딩	가능
+708	round	R AW1 N D	rˈaʊnd	raʊnd	ᄙᅡ운ᄃᆞ	가능
+709	save	S EY1 V	sˈeɪv	seɪv	세이ᇦ	가능
+710	stand	S T AE1 N D	stˈænd	stænd	ᄉᆞ탠ᄃᆞ	가능
+711	stuff	S T AH1 F	stˈʌf	stʌf	ᄉᆞ터ᇴ	가능
+712	tax	T AE1 K S	tˈæks	tæks	탴ᄉᆞ	가능
+713	whatever	W AH2 T EH1 V ER0	wˌʌtˈevər	ˌwʌ-ˈte-vər	워테ᄫᅥᇐ	가능
+714	amount	AH0 M AW1 N T	əmˈaʊnt	ə-ˈmaʊnt	어마운ᄐᆞ	가능
+715	blue	B L UW1	blˈu	blu	ᄇᆞ루	가능
+716	countries	K AH1 N T R IY0 Z	kˈʌntriz	ˈkʌn-triz	컨ᄐᆞᄙᅵᅀᆞ	가능
+717	david	D EY1 V IH0 D	dˈeɪvɪd	ˈdeɪ-vɪd	데이ᄫᅵᆮ	가능
+718	drive	D R AY1 V	drˈaɪv	draɪv	ᄃᆞᄙᅡ이ᇦ	가능
+719	eat	IY1 T	ˈit	it	이ᄐᆞ	가능
+720	fall	F AO1 L	fˈɔl	fɔl	ᅗᅩᆯ	가능
+721	fast	F AE1 S T	fˈæst	fæst	ᅗᅢᆺᄐᆞ	가능
+722	federal	F EH1 D ER0 AH0 L	fˈedərəl	ˈfe-də-rəl	ᅗᅦ더ᄙᅥᆯ	가능
+723	feeling	F IY1 L IH0 NG	fˈilɪŋ	ˈfi-lɪŋ	ᅗᅵ링	가능
+724	felt	F EH1 L T	fˈelt	felt	ᅗᅦᆯᄐᆞ	가능
+725	green	G R IY1 N	grˈin	grin	ᄀᆞᄙᅵᄂᆞ	가능
+726	league	L IY1 G	lˈig	lig	리ᄀᆞ	가능
+727	management	M AE1 N AH0 JH M AH0 N T	mˈænəʤmənt	ˈmæ-nəʤ-mənt	매넞먼ᄐᆞ	가능
+728	match	M AE1 CH	mˈæʧ	mæʧ	맻	가능
+729	model	M AA1 D AH0 L	mˈɑdəl	ˈmɑ-dəl	마덜	가능
+730	picture	P IH1 K CH ER0	pˈɪkʧər	ˈpɪk-ʧər	핔처ᇐ	가능
+731	size	S AY1 Z	sˈaɪz	saɪz	사이ᇫ	가능
+732	step	S T EH1 P	stˈep	step	ᄉᆞ텦	가능
+733	trust	T R AH1 S T	trˈʌst	trʌst	ᄐᆞᄙᅥᆺᄐᆞ	가능
+734	central	S EH1 N T R AH0 L	sˈentrəl	ˈsen-trəl	센ᄐᆞᄙᅥᆯ	가능
+735	changes	CH EY1 N JH AH0 Z	ʧˈeɪnʤəz	ˈʧeɪn-ʤəz	체인저ᇫ	가능
+736	england	IH1 NG G L AH0 N D	ˈɪŋglənd	ˈɪŋ-glənd	잉ᄀᆞ런ᄃᆞ	가능
+737	forward	F AO1 R W ER0 D	fˈɔrwərd	ˈfɔr-wərd	ᅗᅩᇐ워ᇐᄃᆞ	가능
+738	groups	G R UW1 P S	grˈups	grups	ᄀᆞᄙᅮᄑᆞᄉᆞ	가능
+739	hey	HH EY1	hˈeɪ	heɪ	헤이	가능
+740	key	K IY1	kˈi	ki	키	가능
+741	mom	M AA1 M	mˈɑm	mɑm	맘	가능
+742	page	P EY1 JH	pˈeɪʤ	peɪʤ	페잊	가능
+743	paid	P EY1 D	pˈeɪd	peɪd	페읻	가능
+744	range	R EY1 N JH	rˈeɪnʤ	reɪnʤ	ᄙᅦ인ᄌᆞ	가능
+745	review	R IY2 V Y UW1	rˌivjˈu	ˌri-ˈvju	ᄙᅵᄫᅲ	가능
+746	science	S AY1 AH0 N S	sˈaɪəns	ˈsaɪ-əns	사이언ᄉᆞ	가능
+747	trade	T R EY1 D	trˈeɪd	treɪd	ᄐᆞᄙᅦ읻	가능
+748	uk	Y UW2 K EY1	jˌukˈeɪ	ˌju-ˈkeɪ	유케이	가능
+749	upon	AH0 P AA1 N	əpˈɑn	ə-ˈpɑn	어판	가능
+750	various	V EH1 R IY0 AH0 S	vˈeriəs	ˈve-ri-əs	ᄫᅦᄙᅵ엇	가능
+751	attention	AH0 T EH1 N SH AH0 N	ətˈenʃən	ə-ˈten-ʃən	어텐ᄻᅥᆫ	가능
+752	brother	B R AH1 DH ER0	brˈʌðər	ˈbrʌ-ðər	ᄇᆞᄙᅥᄕᅥᇐ	가능
+753	cannot	K AE1 N AA0 T	kˈænɑt	ˈkæ-nɑt	캐낱	가능
+754	character	K EH1 R IH0 K T ER0	kˈerɪktər	ˈke-rɪk-tər	케ᄙᅵᆿ터ᇐ	가능
+755	chief	CH IY1 F	ʧˈif	ʧif	치ᅗᆞ	가능
+756	cup	K AH1 P	kˈʌp	kʌp	컾	가능
+757	football	F UH1 T B AO2 L	fˈʊtbˌɔl	ˈfʊt-ˌbɔl	ᅗᅮᇀ볼	가능
+758	hate	HH EY1 T	hˈeɪt	heɪt	헤잍	가능
+759	james	JH EY1 M Z	ʤˈeɪmz	ʤeɪmz	제임ᅀᆞ	가능
+760	led	L EH1 D	lˈed	led	렏	가능
+761	looked	L UH1 K T	lˈʊkt	lʊkt	뤀ᄐᆞ	가능
+762	lower	L OW1 ER0	lˈoʊər	ˈloʊ-ər	로우어ᇐ	가능
+763	natural	N AE1 CH ER0 AH0 L	nˈæʧərəl	ˈnæ-ʧə-rəl	내처ᄙᅥᆯ	가능
+764	october	AA0 K T OW1 B ER0	ɑktˈoʊbər	ɑk-ˈtoʊ-bər	앜토우버ᇐ	가능
+765	property	P R AA1 P ER0 T IY0	prˈɑpərti	ˈprɑ-pər-ti	ᄑᆞᄙᅡ퍼ᇐ티	가능
+766	quality	K W AA1 L AH0 T IY0	kwˈɑləti	ˈkwɑ-lə-ti	콰러티	가능
+767	send	S EH1 N D	sˈend	send	센ᄃᆞ	가능
+768	style	S T AY1 L	stˈaɪl	staɪl	ᄉᆞ타일	가능
+769	vote	V OW1 T	vˈoʊt	voʊt	ᄫᅩ웉	가능
+770	amazing	AH0 M EY1 Z IH0 NG	əmˈeɪzɪŋ	ə-ˈmeɪ-zɪŋ	어메이ᅀᅵᆼ	가능
+771	august	AA1 G AH0 S T	ˈɑgəst	ˈɑ-gəst	아것ᄐᆞ	가능
+772	blood	B L AH1 D	blˈʌd	blʌd	ᄇᆞ럳	가능
+773	china	CH AY1 N AH0	ʧˈaɪnə	ˈʧaɪ-nə	차이너	가능
+774	complete	K AH0 M P L IY1 T	kəmplˈit	kəm-ˈplit	컴ᄑᆞ리ᄐᆞ	가능
+775	dog	D AO1 G	dˈɔg	dɔg	독	가능
+776	economic	EH2 K AH0 N AA1 M IH0 K	ˌekənˈɑmɪk	ˌe-kə-ˈnɑ-mɪk	에커나밐	가능
+777	hell	HH EH1 L	hˈel	hel	헬	가능
+778	involved	IH2 N V AA1 L V D	ˌɪnvˈɑlvd	ˌɪn-ˈvɑlvd	인ᄫᅡᆯᄫᆞᄃᆞ	가능
+779	itself	IH2 T S EH1 L F	ˌɪtsˈelf	ˌɪt-ˈself	잍셀ᅗᆞ	가능
+780	language	L AE1 NG G W AH0 JH	lˈæŋgwəʤ	ˈlæŋ-gwəʤ	랭궞	가능
+781	lord	L AO1 R D	lˈɔrd	lɔrd	로ᇐᄃᆞ	가능
+782	november	N OW0 V EH1 M B ER0	noʊvˈembər	noʊ-ˈvem-bər	노우ᄫᅦᆷ버ᇐ	가능
+783	oil	OY1 L	ˈɔɪl	ɔɪl	오일	가능
+784	related	R IH0 L EY1 T IH0 D	rɪlˈeɪtɪd	rɪ-ˈleɪ-tɪd	ᄙᅵ레이틷	가능
+785	serious	S IH1 R IY0 AH0 S	sˈɪriəs	ˈsɪ-ri-əs	시ᄙᅵ엇	가능
+786	stage	S T EY1 JH	stˈeɪʤ	steɪʤ	ᄉᆞ테잊	가능
+787	terms	T ER1 M Z	tˈɜrmz	tɜrmz	ᄐힻᇐᄆᆞᅀᆞ	가능
+788	title	T AY1 T AH0 L	tˈaɪtəl	ˈtaɪ-təl	타이털	가능
+789	add	AE1 D	ˈæd	æd	앧	가능
+790	article	AA1 R T AH0 K AH0 L	ˈɑrtəkəl	ˈɑr-tə-kəl	아ᇐ터컬	가능
+791	attack	AH0 T AE1 K	ətˈæk	ə-ˈtæk	어탴	가능
+792	born	B AO1 R N	bˈɔrn	bɔrn	보ᇐᄂᆞ	가능
+793	damn	D AE1 M	dˈæm	dæm	댐	가능
+794	decided	D IH2 S AY1 D IH0 D	dˌɪsˈaɪdɪd	ˌdɪ-ˈsaɪ-dɪd	디사이딛	가능
+795	decision	D IH0 S IH1 ZH AH0 N	dɪsˈɪʒən	dɪ-ˈsɪ-ʒən	디시ᅍᅥᆫ	가능
+796	enjoy	EH2 N JH OY1	ˌenʤˈɔɪ	ˌen-ˈʤɔɪ	엔조이	가능
+797	entire	IH0 N T AY1 ER0	ɪntˈaɪər	ɪn-ˈtaɪ-ər	인타이어ᇐ	가능
+798	french	F R EH1 N CH	frˈenʧ	frenʧ	ᅗᆞᄙᅦᆫᄎᆞ	가능
+799	january	JH AE1 N Y UW0 EH2 R IY0	ʤˈænjuˌeri	ˈʤæ-nju-ˌe-ri	재뉴에ᄙᅵ	가능
+800	kill	K IH1 L	kˈɪl	kɪl	킬	가능
+801	met	M EH1 T	mˈet	met	멭	가능
+802	perhaps	P ER0 HH AE1 P S	pərhˈæps	pər-ˈhæps	퍼ᇐ햎ᄉᆞ	가능
+803	poor	P UW1 R	pˈur	pur	푸ᄙᆞ	가능
+804	release	R IY0 L IY1 S	rilˈis	ri-ˈlis	ᄙᅵ리ᄉᆞ	가능
+805	situation	S IH2 CH UW0 EY1 SH AH0 N	sˌɪʧuˈeɪʃən	ˌsɪ-ʧu-ˈeɪ-ʃən	시추에이ᄻᅥᆫ	가능
+806	technology	T EH0 K N AA1 L AH0 JH IY0	teknˈɑləʤi	tek-ˈnɑ-lə-ʤi	텤나러지	가능
+807	turned	T ER1 N D	tˈɜrnd	tɜrnd	ᄐힻᇐᄂᆞᄃᆞ	가능
+808	website	W EH1 B S AY2 T	wˈebsˌaɪt	ˈweb-ˌsaɪt	웹사잍	가능
+809	written	R IH1 T AH0 N	rˈɪtən	ˈrɪ-tən	ᄙᅵ턴	가능
+810	choice	CH OY1 S	ʧˈɔɪs	ʧɔɪs	초잇	가능
+811	code	K OW1 D	kˈoʊd	koʊd	코욷	가능
+812	considered	K AH0 N S IH1 D ER0 D	kənsˈɪdərd	kən-ˈsɪ-dərd	컨시더ᇐᄃᆞ	가능
+813	continue	K AH0 N T IH1 N Y UW0	kəntˈɪnju	kən-ˈtɪ-nju	컨티뉴	가능
+814	council	K AW1 N S AH0 L	kˈaʊnsəl	ˈkaʊn-səl	카운설	가능
+815	cover	K AH1 V ER0	kˈʌvər	ˈkʌ-vər	커ᄫᅥᇐ	가능
+816	currently	K ER1 AH0 N T L IY0	kˈɜrəntli	ˈkɜ-rənt-li	ᄏힻᄙᅥᆫᄐᆞ리	가능
+817	door	D AO1 R	dˈɔr	dɔr	도ᇐ	가능
+818	election	IH0 L EH1 K SH AH0 N	ɪlˈekʃən	ɪ-ˈlek-ʃən	이렠ᄻᅥᆫ	가능
+819	european	Y UH2 R AH0 P IY1 AH0 N	jˌʊrəpˈiən	ˌjʊ-rə-ˈpi-ən	유ᄙᅥ피언	가능
+820	events	IH0 V EH1 N T S	ɪvˈents	ɪ-ˈvents	이ᄫᅦᆫᄐᆞᄉᆞ	가능
+821	financial	F AH0 N AE1 N SH AH0 L	fənˈænʃəl	fə-ˈnæn-ʃəl	ᅗᅥ낸ᄻᅥᆯ	가능
+822	foreign	F AO1 R AH0 N	fˈɔrən	ˈfɔ-rən	ᅗᅩᄙᅥᆫ	가능
+823	hair	HH EH1 R	hˈer	her	헤ᇐ	가능
+824	increase	IH2 N K R IY1 S	ˌɪnkrˈis	ˌɪn-ˈkris	인ᄏᆞᄙᅵᄉᆞ	가능
+825	legal	L IY1 G AH0 L	lˈigəl	ˈli-gəl	리걸	가능
+826	lose	L UW1 Z	lˈuz	luz	루ᅀᆞ	가능
+827	michael	M AY1 K AH0 L	mˈaɪkəl	ˈmaɪ-kəl	마이컬	가능
+828	pick	P IH1 K	pˈɪk	pɪk	핔	가능
+829	race	R EY1 S	rˈeɪs	reɪs	ᄙᅦ잇	가능
+830	seem	S IY1 M	sˈim	sim	시ᄆᆞ	가능
+831	seven	S EH1 V AH0 N	sˈevən	ˈse-vən	세ᄫᅥᆫ	가능
+832	sign	S AY1 N	sˈaɪn	saɪn	사인	가능
+833	simple	S IH1 M P AH0 L	sˈɪmpəl	ˈsɪm-pəl	심펄	가능
+834	simply	S IH1 M P L IY0	sˈɪmpli	ˈsɪm-pli	심ᄑᆞ리	가능
+835	staff	S T AE1 F	stˈæf	stæf	ᄉᆞ태ᇴ	가능
+836	super	S UW1 P ER0	sˈupər	ˈsu-pər	수퍼ᇐ	가능
+837	union	Y UW1 N Y AH0 N	jˈunjən	ˈju-njən	유년	가능
+838	walk	W AO1 K	wˈɔk	wɔk	웤	가능
+839	washington	W AA1 SH IH0 NG T AH0 N	wˈɑʃɪŋtən	ˈwɑ-ʃɪŋ-tən	와ᄻᅵᆼ턴	가능
+840	bed	B EH1 D	bˈed	bed	벧	가능
+841	began	B IH0 G AE1 N	bɪgˈæn	bɪ-ˈgæn	비갠	가능
+842	built	B IH1 L T	bˈɪlt	bɪlt	빌ᄐᆞ	가능
+843	career	K ER0 IH1 R	kərˈɪr	kə-ˈrɪr	커ᄙᅵᇐ	가능
+844	changed	CH EY1 N JH D	ʧˈeɪnʤd	ʧeɪnʤd	체인ᄌᆞᄃᆞ	가능
+845	crazy	K R EY1 Z IY0	krˈeɪzi	ˈkreɪ-zi	ᄏᆞᄙᅦ이ᅀᅵ	가능
+846	daily	D EY1 L IY0	dˈeɪli	ˈdeɪ-li	데이리	가능
+847	daughter	D AO1 T ER0	dˈɔtər	ˈdɔ-tər	도터ᇐ	가능
+848	december	D IH0 S EH1 M B ER0	dɪsˈembər	dɪ-ˈsem-bər	디셈버ᇐ	가능
+849	die	D AY1	dˈaɪ	daɪ	다이	가능
+850	difficult	D IH1 F AH0 K AH0 L T	dˈɪfəkəlt	ˈdɪ-fə-kəlt	디ᅗᅥ컬ᄐᆞ	가능
+851	figure	F IH1 G Y ER0	fˈɪgjər	ˈfɪ-gjər	ᅗᅵ겨ᇐ	가능
+852	hospital	HH AA1 S P IH2 T AH0 L	hˈɑspˌɪtəl	ˈhɑ-ˌspɪ-təl	하ᄉᆞ피털	가능
+853	knows	N OW1 Z	nˈoʊz	noʊz	노우ᇫ	가능
+854	loss	L AO1 S	lˈɔs	lɔs	롯	가능
+855	modern	M AA1 D ER0 N	mˈɑdərn	ˈmɑ-dərn	마더ᇐᄂᆞ	가능
+856	ones	W AH1 N Z	wˈʌnz	wʌnz	원ᅀᆞ	가능
+857	paper	P EY1 P ER0	pˈeɪpər	ˈpeɪ-pər	페이퍼ᇐ	가능
+858	parts	P AA1 R T S	pˈɑrts	pɑrts	파ᇐᄐᆞᄉᆞ	가능
+859	popular	P AA1 P Y AH0 L ER0	pˈɑpjələr	ˈpɑ-pjə-lər	파펴러ᇐ	가능
+860	published	P AH1 B L IH0 SH T	pˈʌblɪʃt	ˈpʌ-blɪʃt	퍼ᄇᆞ리ퟲᄐᆞ	가능
+861	safe	S EY1 F	sˈeɪf	seɪf	세이ᇴ	가능
+862	starting	S T AA1 R T IH0 NG	stˈɑrtɪŋ	ˈstɑr-tɪŋ	ᄉᆞ타ᇐ팅	가능
+863	systems	S IH1 S T AH0 M Z	sˈɪstəmz	ˈsɪ-stəmz	시ᄉᆞ텀ᅀᆞ	가능
+864	version	V ER1 ZH AH0 N	vˈɜrʒən	ˈvɜr-ʒən	ᄫힻᇐᅍᅥᆫ	가능
+865	voice	V OY1 S	vˈɔɪs	vɔɪs	ᄫᅩ잇	가능
+866	whose	HH UW1 Z	hˈuz	huz	후ᅀᆞ	가능
+867	writing	R AY1 T IH0 NG	rˈaɪtɪŋ	ˈraɪ-tɪŋ	ᄙᅡ이팅	가능
+868	army	AA1 R M IY0	ˈɑrmi	ˈɑr-mi	아ᇐ미	가능
+869	australia	AO0 S T R EY1 L Y AH0	ɔstrˈeɪljə	ɔ-ˈstreɪ-ljə	오ᄉᆞᄐᆞᄙᅦ이려	가능
+870	earth	ER1 TH	ˈɜrθ	ɜrθ	ᄋힻᇐᅛᆞ	가능
+871	forget	F ER0 G EH1 T	fərgˈet	fər-ˈget	ᅗᅥᇐ겥	가능
+872	goal	G OW1 L	gˈoʊl	goʊl	고울	가능
+873	huge	HH Y UW1 JH	hjˈuʤ	hjuʤ	휴ᄌᆞ	가능
+874	internet	IH1 N T ER0 N EH2 T	ˈɪntərnˌet	ˈɪn-tər-ˌnet	인터ᇐ넽	가능
+875	listen	L IH1 S AH0 N	lˈɪsən	ˈlɪ-sən	리선	가능
+876	okay	OW2 K EY1	ˌoʊkˈeɪ	ˌoʊ-ˈkeɪ	오우케이	가능
+877	practice	P R AE1 K T AH0 S	prˈæktəs	ˈpræk-təs	ᄑᆞᄙᅢᆿ텃	가능
+878	rules	R UW1 L Z	rˈulz	rulz	ᄙᅮᄅᆞᅀᆞ	가능
+879	sea	S IY1	sˈi	si	시	가능
+880	sir	S ER1	sˈɜr	sɜr	ᄉힻᇐ	가능
+881	success	S AH0 K S EH1 S	səksˈes	sək-ˈses	섴셋	가능
+882	towards	T AH0 W AO1 R D Z	təwˈɔrdz	tə-ˈwɔrdz	터워ᇐᄃᆞᅀᆞ	가능
+883	waiting	W EY1 T IH0 NG	wˈeɪtɪŋ	ˈweɪ-tɪŋ	웨이팅	가능
+884	ways	W EY1 Z	wˈeɪz	weɪz	웨이ᇫ	가능
+885	access	AE1 K S EH2 S	ˈæksˌes	ˈæk-ˌses	앸셋	가능
+886	base	B EY1 S	bˈeɪs	beɪs	베잇	가능
+887	below	B IH0 L OW1	bɪlˈoʊ	bɪ-ˈloʊ	비로우	가능
+888	created	K R IY0 EY1 T AH0 D	kriˈeɪtəd	kri-ˈeɪ-təd	ᄏᆞᄙᅵ에이턷	가능
+889	deep	D IY1 P	dˈip	dip	디ᄑᆞ	가능
+890	followed	F AA1 L OW0 D	fˈɑloʊd	ˈfɑ-loʊd	ᅗᅡ로욷	가능
+891	la	L AA1	lˈɑ	lɑ	라	가능
+892	lol	L AO1 L	lˈɔl	lɔl	롤	가능
+893	mark	M AA1 R K	mˈɑrk	mɑrk	마ᇐᄏᆞ	가능
+894	missing	M IH1 S IH0 NG	mˈɪsɪŋ	ˈmɪ-sɪŋ	미싱	가능
+895	offer	AO1 F ER0	ˈɔfər	ˈɔ-fər	오ᅗᅥᇐ	가능
+896	pass	P AE1 S	pˈæs	pæs	팻	가능
+897	professional	P R AH0 F EH1 SH AH0 N AH0 L	prəfˈeʃənəl	prə-ˈfe-ʃə-nəl	ᄑᆞᄙᅥᅗᅦᄻᅥ널	가능
+898	released	R IY0 L IY1 S T	rilˈist	ri-ˈlist	ᄙᅵ리ᄉᆞᄐᆞ	가능
+899	risk	R IH1 S K	rˈɪsk	rɪsk	ᄙᅵᆺᄏᆞ	가능
+900	schools	S K UW1 L Z	skˈulz	skulz	ᄉᆞ쿠ᄅᆞᅀᆞ	가능
+901	sleep	S L IY1 P	slˈip	slip	ᄉᆞ리ᄑᆞ	가능
+902	table	T EY1 B AH0 L	tˈeɪbəl	ˈteɪ-bəl	테이벌	가능
+903	ten	T EH1 N	tˈen	ten	텐	가능
+904	truth	T R UW1 TH	trˈuθ	truθ	ᄐᆞᄙᅮᅛᆞ	가능
+905	ball	B AO1 L	bˈɔl	bɔl	볼	가능
+906	box	B AA1 K S	bˈɑks	bɑks	밬ᄉᆞ	가능
+907	build	B IH1 L D	bˈɪld	bɪld	빌ᄃᆞ	가능
+908	card	K AA1 R D	kˈɑrd	kɑrd	카ᇐᄃᆞ	가능
+909	cases	K EY1 S AH0 Z	kˈeɪsəz	ˈkeɪ-səz	케이서ᇫ	가능
+910	dark	D AA1 R K	dˈɑrk	dɑrk	다ᇐᄏᆞ	가능
+911	district	D IH1 S T R IH0 K T	dˈɪstrɪkt	ˈdɪ-strɪkt	디ᄉᆞᄐᆞᄙᅵᆿᄐᆞ	가능
+912	europe	Y UH1 R AH0 P	jˈʊrəp	ˈjʊ-rəp	유ᄙᅥᇁ	가능
+913	george	JH AO1 R JH	ʤˈɔrʤ	ʤɔrʤ	조ᇐᄌᆞ	가능
+914	india	IH1 N D IY0 AH0	ˈɪndiə	ˈɪn-di-ə	인디어	가능
+915	mine	M AY1 N	mˈaɪn	maɪn	마인	가능
+916	minister	M IH1 N AH0 S T ER0	mˈɪnəstər	ˈmɪ-nə-stər	미너ᄉᆞ터ᇐ	가능
+917	note	N OW1 T	nˈoʊt	noʊt	노웉	가능
+918	percent	P ER0 S EH1 N T	pərsˈent	pər-ˈsent	퍼ᇐ센ᄐᆞ	가능
+919	piece	P IY1 S	pˈis	pis	피ᄉᆞ	가능
+920	products	P R AA1 D AH0 K T S	prˈɑdəkts	ˈprɑ-dəkts	ᄑᆞᄙᅡ덬ᄐᆞᄉᆞ	가능
+921	recent	R IY1 S AH0 N T	rˈisənt	ˈri-sənt	ᄙᅵ선ᄐᆞ	가능
+922	seeing	S IY1 IH0 NG	sˈiɪŋ	ˈsi-ɪŋ	시잉	가능
+923	straight	S T R EY1 T	strˈeɪt	streɪt	ᄉᆞᄐᆞᄙᅦ잍	가능
+924	visit	V IH1 Z IH0 T	vˈɪzɪt	ˈvɪ-zɪt	ᄫᅵᅀᅵᇀ	가능
+925	wall	W AO1 L	wˈɔl	wɔl	월	가능
+926	wanna	W AA1 N AH0	wˈɑnə	ˈwɑ-nə	와너	가능
+927	wrote	R OW1 T	rˈoʊt	roʊt	ᄙᅩ웉	가능
+928	allowed	AH0 L AW1 D	əlˈaʊd	ə-ˈlaʊd	어라욷	가능
+929	boys	B OY1 Z	bˈɔɪz	bɔɪz	보이ᇫ	가능
+930	culture	K AH1 L CH ER0	kˈʌlʧər	ˈkʌl-ʧər	컬처ᇐ	가능
+931	etc	EH2 T S EH1 T ER0 AH0	ˌetsˈetərə	ˌet-ˈse-tə-rə	엩세터ᄙᅥ	가능
+932	fans	F AE1 N Z	fˈænz	fænz	ᅗᅢᆫᅀᆞ	가능
+933	february	F EH1 B Y AH0 W EH2 R IY0	fˈebjəwˌeri	ˈfe-bjə-ˌwe-ri	ᅗᅦ벼웨ᄙᅵ	가능
+934	gives	G IH1 V Z	gˈɪvz	gɪvz	기ᇦᅀᆞ	가능
+935	growth	G R OW1 TH	grˈoʊθ	groʊθ	ᄀᆞᄙᅩ우ᇇ	가능
+936	included	IH2 N K L UW1 D AH0 D	ˌɪnklˈudəd	ˌɪn-ˈklu-dəd	인ᄏᆞ루덛	가능
+937	married	M EH1 R IY0 D	mˈerid	ˈme-rid	메ᄙᅵᄃᆞ	가능
+938	officer	AO1 F AH0 S ER0	ˈɔfəsər	ˈɔ-fə-sər	오ᅗᅥ서ᇐ	가능
+939	pain	P EY1 N	pˈeɪn	peɪn	페인	가능
+940	paul	P AO1 L	pˈɔl	pɔl	폴	가능
+941	places	P L EY1 S AH0 Z	plˈeɪsəz	ˈpleɪ-səz	ᄑᆞ레이서ᇫ	가능
+942	respect	R IH0 S P EH1 K T	rɪspˈekt	rɪ-ˈspekt	ᄙᅵᄉᆞ펰ᄐᆞ	가능
+943	response	R IH0 S P AA1 N S	rɪspˈɑns	rɪ-ˈspɑns	ᄙᅵᄉᆞ판ᄉᆞ	가능
+944	river	R IH1 V ER0	rˈɪvər	ˈrɪ-vər	ᄙᅵᄫᅥᇐ	가능
+945	rock	R AA1 K	rˈɑk	rɑk	ᄙᅡᆿ	가능
+946	shall	SH AE1 L	ʃˈæl	ʃæl	ᄻᅢᆯ	가능
+947	speak	S P IY1 K	spˈik	spik	ᄉᆞ피ᄏᆞ	가능
+948	specific	S P AH0 S IH1 F IH0 K	spəsˈɪfɪk	spə-ˈsɪ-fɪk	ᄉᆞ퍼시ᅗᅵᆿ	가능
+949	standard	S T AE1 N D ER0 D	stˈændərd	ˈstæn-dərd	ᄉᆞ탠더ᇐᄃᆞ	가능
+950	tonight	T AH0 N AY1 T	tənˈaɪt	tə-ˈnaɪt	터나잍	가능
+951	write	R AY1 T	rˈaɪt	raɪt	ᄙᅡ잍	가능
+952	album	AE1 L B AH0 M	ˈælbəm	ˈæl-bəm	앨범	가능
+953	century	S EH1 N CH ER0 IY0	sˈenʧəri	ˈsen-ʧə-ri	센처ᄙᅵ	가능
+954	charge	CH AA1 R JH	ʧˈɑrʤ	ʧɑrʤ	차ᇐᄌᆞ	가능
+955	cold	K OW1 L D	kˈoʊld	koʊld	코울ᄃᆞ	가능
+956	create	K R IY0 EY1 T	kriˈeɪt	kri-ˈeɪt	ᄏᆞᄙᅵ에잍	가능
+957	effect	IH0 F EH1 K T	ɪfˈekt	ɪ-ˈfekt	이ᅗᅦᆿᄐᆞ	가능
+958	eight	EY1 T	ˈeɪt	eɪt	에잍	가능
+959	except	IH0 K S EH1 P T	ɪksˈept	ɪk-ˈsept	잌셒ᄐᆞ	가능
+960	eye	AY1	ˈaɪ	aɪ	아이	가능
+961	funny	F AH1 N IY0	fˈʌni	ˈfʌ-ni	ᅗᅥ니	가능
+962	limited	L IH1 M AH0 T AH0 D	lˈɪmətəd	ˈlɪ-mə-təd	리머턷	가능
+963	moving	M UW1 V IH0 NG	mˈuvɪŋ	ˈmu-vɪŋ	무ᄫᅵᆼ	가능
+964	network	N EH1 T W ER2 K	nˈetwˌɜrk	ˈne-ˌtwɜrk	네퉈ᇐᄏᆞ	가능
+965	peace	P IY1 S	pˈis	pis	피ᄉᆞ	가능
+966	provided	P R AH0 V AY1 D IH0 D	prəvˈaɪdɪd	prə-ˈvaɪ-dɪd	ᄑᆞᄙᅥᄫᅡ이딛	가능
+967	recently	R IY1 S AH0 N T L IY0	rˈisəntli	ˈri-sənt-li	ᄙᅵ선ᄐᆞ리	가능
+968	required	R IY0 K W AY1 ER0 D	rikwˈaɪərd	ri-ˈkwaɪ-ərd	ᄙᅵ콰이어ᇐᄃᆞ	가능
+969	sales	S EY1 L Z	sˈeɪlz	seɪlz	세일ᅀᆞ	가능
+970	spent	S P EH1 N T	spˈent	spent	ᄉᆞ펜ᄐᆞ	가능
+971	store	S T AO1 R	stˈɔr	stɔr	ᄉᆞ토ᇐ	가능
+972	student	S T UW1 D AH0 N T	stˈudənt	ˈstu-dənt	ᄉᆞ투던ᄐᆞ	가능
+973	tomorrow	T AH0 M AA1 R OW2	təmˈɑrˌoʊ	tə-ˈmɑ-ˌroʊ	터마ᄙᅩ우	가능
+974	track	T R AE1 K	trˈæk	træk	ᄐᆞᄙᅢᆿ	가능
+975	via	V AY1 AH0	vˈaɪə	ˈvaɪ-ə	ᄫᅡ이어	가능
+976	watching	W AA1 CH IH0 NG	wˈɑʧɪŋ	ˈwɑ-ʧɪŋ	와칭	가능
+977	weight	W EY1 T	wˈeɪt	weɪt	웨잍	가능
+978	addition	AH0 D IH1 SH AH0 N	ədˈɪʃən	ə-ˈdɪ-ʃən	어디ᄻᅥᆫ	가능
+979	ahead	AH0 HH EH1 D	əhˈed	ə-ˈhed	어헫	가능
+980	allow	AH0 L AW1	əlˈaʊ	ə-ˈlaʊ	어라우	가능
+981	anti	AE1 N T IY2	ˈæntˌi	ˈæn-ˌti	앤티	가능
+982	association	AH0 S OW2 S IY0 EY1 SH AH0 N	əsˌoʊsiˈeɪʃən	ə-ˌsoʊ-si-ˈeɪ-ʃən	어소우시에이ᄻᅥᆫ	가능
+983	beat	B IY1 T	bˈit	bit	비ᄐᆞ	가능
+984	brown	B R AW1 N	brˈaʊn	braʊn	ᄇᆞᄙᅡ운	가능
+985	capital	K AE1 P AH0 T AH0 L	kˈæpətəl	ˈkæ-pə-təl	캐퍼털	가능
+986	chinese	CH AY0 N IY1 Z	ʧaɪnˈiz	ʧaɪ-ˈniz	차이니ᅀᆞ	가능
+987	committee	K AH0 M IH1 T IY0	kəmˈɪti	kə-ˈmɪ-ti	커미티	가능
+988	conference	K AA1 N F ER0 AH0 N S	kˈɑnfərəns	ˈkɑn-fə-rəns	칸ᅗᅥᄙᅥᆫᄉᆞ	가능
+989	difference	D IH1 F ER0 AH0 N S	dˈɪfərəns	ˈdɪ-fə-rəns	디ᅗᅥᄙᅥᆫᄉᆞ	가능
+990	double	D AH1 B AH0 L	dˈʌbəl	ˈdʌ-bəl	더벌	가능
+991	expect	IH0 K S P EH1 K T	ɪkspˈekt	ɪk-ˈspekt	잌ᄉᆞ펰ᄐᆞ	가능
+992	gas	G AE1 S	gˈæs	gæs	갯	가능
+993	island	AY1 L AH0 N D	ˈaɪlənd	ˈaɪ-lənd	아이런ᄃᆞ	가능
+994	moved	M UW1 V D	mˈuvd	muvd	무ᄫᆞᄃᆞ	가능
+995	normal	N AO1 R M AH0 L	nˈɔrməl	ˈnɔr-məl	노ᇐ멀	가능
+996	plans	P L AE1 N Z	plˈænz	plænz	ᄑᆞ랜ᅀᆞ	가능
+997	population	P AA2 P Y AH0 L EY1 SH AH0 N	pˌɑpjəlˈeɪʃən	ˌpɑ-pjə-ˈleɪ-ʃən	파펴레이ᄻᅥᆫ	가능
+998	potential	P AH0 T EH1 N SH AH0 L	pətˈenʃəl	pə-ˈten-ʃəl	퍼텐ᄻᅥᆯ	가능
+999	pressure	P R EH1 SH ER0	prˈeʃər	ˈpre-ʃər	ᄑᆞᄙᅦᄻᅥᇐ	가능
+1000	radio	R EY1 D IY0 OW2	rˈeɪdiˌoʊ	ˈreɪ-di-ˌoʊ	ᄙᅦ이디오우	가능

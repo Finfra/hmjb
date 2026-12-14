@@ -1,0 +1,41 @@
+{
+  "name": "hmjb",
+  "version": "0.1.0",
+  "private": true,
+  "description": "훈민정발 — IPA(음절 표기) → 훈민정음 조합형 자모 결정론 변환기 (Python hmjb_conv 이식본)",
+  "type": "module",
+  "main": "hmjb.js",
+  "exports": {
+    ".": "./hmjb.js",
+    "./rules.json": "./rules.json"
+  },
+  "files": [
+    "hmjb.js",
+    "rules.json",
+    "README.md"
+  ],
+  "scripts": {
+    "rules": "python3 ../tools/conv_dump.py rules > rules.json",
+    "test": "node --test hmjb.test.cjs"
+  },
+  "engines": {
+    "node": ">=18.20"
+  },
+  "keywords": [
+    "hangul",
+    "hunminjeongeum",
+    "ipa",
+    "pronunciation",
+    "korean",
+    "english"
+  ],
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "Finfra",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/finfra/hmjb.git",
+    "directory": "js"
+  },
+  "homepage": "https://finfra.github.io/hmjb/"
+}

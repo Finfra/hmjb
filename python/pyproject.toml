@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hmjb"
+version = "0.1.0"
+description = "훈민정발 — IPA 를 훈민정음 조합형 자모로 바꾸는 결정론 변환기"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "Finfra" }]
+keywords = ["hangul", "ipa", "pronunciation", "english", "훈민정발"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Korean",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://finfra.github.io/hmjb/"
+Source = "https://github.com/finfra/hmjb"
+
+[project.scripts]
+hmjb = "hmjb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hmjb = ["rules.json"]

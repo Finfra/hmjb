@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko"><meta charset="utf-8"><title>훈민정발 임베드 예시</title>
+<!-- ① 이 한 줄로 웹폰트를 붙인다 (경로는 hmjb.css 를 둔 위치) -->
+<link rel="stylesheet" href="hmjb.css">
+<style>
+body { font: 16px/1.6 -apple-system, sans-serif; margin: 32px; max-width: 760px; }
+td { padding: 4px 14px; border-bottom: 1px solid #ddd; }
+.big { font-size: 30px; }
+code, pre { background: #f4f4f4; }
+pre { padding: 10px; }
+</style>
+<h1>훈민정발 임베드 예시</h1>
+<p>정본은 음절을 표기한 IPA — 훈민정발은 그것을 한글로 그린 것.</p>
+<pre class="hmjb">&lt;link rel="stylesheet" href="https://&lt;배포 위치&gt;/assets/fonts/hmjb.css"&gt;
+&lt;span class="hmjb"&gt;ᄫᅵᅍᅥᆫ&lt;/span&gt;</pre>
+<p>② 훈민정발을 담은 요소에 <code>class="hmjb"</code> 를 붙인다. 영어·IPA 는 페이지 글꼴 그대로 나오고, 한글·옛 자모가 있을 때만 폰트(0.8MB)를 내려받는다.</p>
+<table>
+<tr><th>영어</th><th>IPA</th><th>훈민정발</th><th>외래어 표기</th></tr>
+<tr><td>father</td><td>ˈfɑ-ðər</td><td class="hmjb big">ᅗᅡᄕᅥᇐ</td><td>파더</td></tr>
+<tr><td>very</td><td>ˈve-ri</td><td class="hmjb big">ᄫᅦᄙᅵ</td><td>베리</td></tr>
+<tr><td>berry</td><td>ˈbe-ri</td><td class="hmjb big">베ᄙᅵ</td><td>베리</td></tr>
+<tr><td>vision</td><td>ˈvɪ-ʒən</td><td class="hmjb big">ᄫᅵᅍᅥᆫ</td><td>비전</td></tr>
+<tr><td>sheep</td><td>ʃip</td><td class="hmjb big">ᄻᅵᄑᆞ</td><td>시프</td></tr>
+<tr><td>ship</td><td>ʃɪp</td><td class="hmjb big">ᄻᅵᇁ</td><td>십</td></tr>
+</table>
+<p>글꼴: fontGen hmjb Gothic (SIL OFL 1.1 — <a href="hmjbGothic/OFL.txt">OFL.txt</a>)</p>
+</html>

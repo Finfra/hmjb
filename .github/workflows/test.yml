@@ -1,0 +1,20 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: cd experiments/실험4_변환기 && python3 -m unittest test_hmjb_conv
+      - run: python3 -m unittest discover -s python/tests
+      - run: python3 python/build_rules.py --check
+      - run: node --test js/hmjb.test.cjs tools/test-server/server.test.js

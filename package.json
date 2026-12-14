@@ -1,0 +1,10 @@
+{
+  "name": "hmjb",
+  "private": true,
+  "description": "훈민정발 — 테스트 노드 서버(:49872) 등 개발 도구",
+  "scripts": {
+    "serve": "node tools/test-server/server.js",
+    "test": "node --test \"tools/**/*.test.js\" js/hmjb.test.cjs",
+    "web-check": "node tools/web-check/check.cjs"
+  }
+}

@@ -1,0 +1,27 @@
+/* 훈민정발 임베드 스니펫 (Issue21) — 페이지에 한 줄:
+ *   <link rel="stylesheet" href="<배포 위치>/assets/fonts/hmjb.css">
+ * 그 뒤 훈민정발을 담은 요소에 class="hmjb" (명조는 class="hmjb-serif").
+ *
+ * unicode-range — 페이지에 아래 구간 글자가 있을 때만 폰트를 내려받는다(영어만 있는 페이지는 0바이트).
+ *   U+1100-11FF 첫가끝 자모 · U+A960-A97F 확장 A(초성) · U+D7B0-D7FF 확장 B(중성·종성)
+ *   U+302E-302F 방점 · U+AC00-D7A3 현대 음절 · U+3131-318E 호환 자모
+ * 현대 음절을 넣는 이유: 훈민정발 출력은 현대 음절(캩)과 첫가끝 묶음(ᄫᅵᅍᅥᆫ)이 섞인다 — 한쪽만 다른 폰트로
+ * 그려지면 글자 모양·폭이 갈린다. 라틴(IPA 등)은 넣지 않아 페이지 본문 글꼴을 그대로 쓴다.
+ * hmjb Myeongjo 의 첫가끝 조합 위치 결함(2026.12.13 발견)은 fontGen 에서 고침 — 두 벌 모두 사용 가능
+ * 폰트: fontGen hmjb Gothic·hmjb Myeongjo (SIL OFL 1.1 — 같은 폴더 OFL.txt·FONTLOG.txt 를 함께 배포)
+ * local() 은 쓰지 않음 — 설치본과 판이 갈리면 화면이 달라짐. url() 은 이 CSS 파일 기준 상대경로 — CSS 와 폴더 구조째 옮기면 그대로 동작. 다른 출처에서 부르면 CORS 허용 필요.
+ */
+@font-face {
+  font-family: "hmjb Gothic";
+  src: url("hmjbGothic/hmjbGothic-Regular.woff2") format("woff2");
+  unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: "hmjb Myeongjo";
+  src: url("hmjbMyeongjo/hmjbMyeongjo-Regular.woff2") format("woff2");
+  unicode-range: U+1100-11FF, U+302E-302F, U+3131-318E, U+A960-A97F, U+AC00-D7A3, U+D7B0-D7FF;
+  font-display: swap;
+}
+.hmjb { font-family: "hmjb Gothic", monospace; }
+.hmjb-serif { font-family: "hmjb Myeongjo", serif; }
