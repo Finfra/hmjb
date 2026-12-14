@@ -58,7 +58,7 @@ tags: [훈민정발, 영어발음, 훈민정음, IPA, 옛한글, 한글]
 | Python 패키지 `hmjb`     | `pip install hmjb`                                      | ✅ [PyPI](https://pypi.org/project/hmjb/) 공개 (0.1.0) |
 | npm 패키지 `hmjb`        | `npm i hmjb`                                            | 준비 완료(`js/`) — npm 등록 예정 · 그 전에는 `npm i ./js` |
 | AI Agent skill           | 규칙표를 익힌 AI 가 사전 없이 변환                       | 작성 완료 — 별도 저장소로 공개 예정 · 눈가림 평가 40단어 규칙 적용 오류 0 |
-| 폰트 hmjb Gothic·Myeongjo | 설치용 TTF·웹폰트 woff2 묶음(zip)                        | [GitHub Release](https://github.com/Finfra/hmjb/releases/latest) 에서 내려받기 |
+| 폰트 hmjb 5종(Gothic·Myeongjo·Calli·Hangul Mono·Latin Mono) | 설치용 TTF·웹폰트 woff2 묶음(zip) · 설명·견본 [fonts/](../fonts/README.md) | [GitHub Release](https://github.com/Finfra/hmjb/releases/latest) 에서 내려받기 |
 
 설치하면 명령줄에서 IPA 를 바로 바꾼다.
 

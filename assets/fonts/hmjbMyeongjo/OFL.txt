@@ -1,4 +1,4 @@
-Copyright 2026 The fontGen Project Authors (fontGen fontGen). Derived from Source Han Serif: Copyright 2017-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Latin from Sarasa Mono Slab K: Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net).
+Copyright 2026 The fontGen Project Authors (fontGen). Derived from Source Han Serif: Copyright 2017-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Latin from Sarasa Mono Slab K: Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net).
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

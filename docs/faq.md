@@ -36,7 +36,7 @@ tags: [훈민정발, FAQ, 강세, 폰트, 옛한글, 라이선스]
 | 웹페이지에 웹폰트를 동봉함   | 방문자는 설치 없이 본다                                                   |
 | 글꼴이 없음                  | 조각나 보이지만 **저장·복사·검색은 글꼴과 무관하게 정상**이다             |
 
-* 전용 폰트 **hmjb Gothic·hmjb Myeongjo**(고정폭, SIL OFL 1.1) — [GitHub Release 에서 내려받기](https://github.com/Finfra/hmjb/releases/latest) (`hmjb-fonts-<버전>.zip`)
+* 전용 폰트 **hmjb Gothic·hmjb Myeongjo**(고정폭, Regular·Bold·Italic, SIL OFL 1.1) — [GitHub Release 에서 내려받기](https://github.com/Finfra/hmjb/releases/latest) (`hmjb-fonts-<버전>.zip` — 붓글씨체 Calli 등 나머지 3종도 같은 묶음). 폰트 표·견본·글자 범위·원천은 [fonts/](../fonts/README.md)
     * macOS: `.ttf` 를 두 번 눌러 Font Book 에서 Install Font · Windows: `.ttf` 를 오른쪽 클릭 → 설치
     * 설치 뒤 문서·메모·채팅 앱에서 글꼴을 hmjb Gothic 으로 고르면 한 글자로 보인다 (Office 의 옛 한글 조합 표시는 앱·판마다 다를 수 있음 — 검증 필요)
     * 웹 페이지는 묶음 안의 `hmjb.css` 한 줄로 붙인다 — 방문자는 설치하지 않아도 된다

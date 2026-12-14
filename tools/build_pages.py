@@ -97,6 +97,7 @@ def md_for_pages(text, here):
     for f in ("LICENSE", "LICENSE-docs.md"):
         text = text.replace(f"](../{f})", f"]({REPO}/blob/main/{f})")
     text = re.sub(r"\]\(\.\./assets/fonts/([^)]+)\)", rf"]({REPO}/blob/main/assets/fonts/\1)", text)
+    text = re.sub(r"\]\(\.\./fonts/([^)]+)\)", rf"]({REPO}/blob/main/fonts/\1)", text)   # 폰트 공개 문서(Issue33)
     if here == "spec":
         # 정본 안의 다른 상대 링크(저장소 파일)는 GitHub 원문으로
         text = re.sub(r"\]\((?!https?://|#|훈민정발-|중간표기)([^)]+)\)", rf"]({REPO}/blob/main/_doc_arch/\1)", text)
