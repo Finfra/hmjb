@@ -16,7 +16,8 @@ const pw = (name) => require(process.env[`HMJB_PW_${name.toUpperCase()}`] || 'pl
 const ROOT = path.resolve(__dirname, '..', '..');
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, '_doc_work', 'web-check'));
 const PORT = 49860 + Math.floor(Math.random() * 60);
-const PAGE = `http://127.0.0.1:${PORT}${process.env.HMJB_WEB_PAGE || '/web/index.html'}`;   // 배포 묶음 점검: HMJB_WEB_PAGE=/dist/site/index.html
+// 게시된 페이지 점검: HMJB_WEB_URL=https://finfra.github.io/hmjb/ (로컬 서버를 띄우지 않음)
+const PAGE = process.env.HMJB_WEB_URL || `http://127.0.0.1:${PORT}${process.env.HMJB_WEB_PAGE || '/web/index.html'}`;   // 배포 묶음 점검: HMJB_WEB_PAGE=/dist/site/index.html
 
 const rows = fs.readFileSync(path.join(ROOT, 'experiments', '실험6_1000단어', 'words_1000.tsv'), 'utf8')
   .trim().split('\n').slice(1).map((l) => l.split('\t'));
@@ -73,12 +74,9 @@ async function run(name, type) {
     r.fonts = await page.evaluate(() => [...document.fonts].map((f) => `${f.family.replace(/"/g, '')}=${f.status}`));
     r.fontOk = r.fonts.includes('hmjb Gothic=loaded');
     // 6) 글꼴 내려받기 링크 — 묶음 zip 이 실제로 내려와야 함 (Issue30)
-    r.zipOk = await page.evaluate(async () => {
-      const a = document.getElementById('fontZip');
-      if (!a) return false;
-      const res = await fetch(a.href);
-      return res.ok && (await res.arrayBuffer()).byteLength > 1e6;
-    });
+    //    (브라우저 fetch 는 다른 출처(GitHub Release)에서 CORS 로 막힘 — Playwright 요청으로 확인)
+    const zipHref = await page.evaluate(() => document.getElementById('fontZip')?.href);
+    r.zipOk = Boolean(zipHref) && await page.request.get(zipHref).then(async (res) => res.ok() && (await res.body()).length > 1e6);
     await page.screenshot({ path: path.join(OUT, `${name}_예시.png`) });
 
     r.pass = r.words === 1000 && r.mismatch.length === 0 && r.stressOk && r.ipaOk && r.errorRowOk && r.fontOk && r.zipOk && !errors.length;
@@ -90,7 +88,7 @@ async function run(name, type) {
 
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
-  const server = await startServer();
+  const server = process.env.HMJB_WEB_URL ? { kill() {} } : await startServer();
   const all = {};
   try {
     for (const name of ['chromium', 'firefox', 'webkit']) {

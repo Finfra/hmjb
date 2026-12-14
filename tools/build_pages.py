@@ -114,6 +114,8 @@ def build(out, release_zip_url=None):
     (out / "docs").mkdir(exist_ok=True)
     for p in sorted((ROOT / "docs").glob("*.md")):
         (out / "docs" / p.name).write_text(md_for_pages(p.read_text(encoding="utf-8"), "docs"), encoding="utf-8")
+    # /docs/ 첫 화면 — jekyll-readme-index 가 Actions 빌드에서 듣지 않아 index.md 로 한 벌 더 (2026.12.14 실측 404)
+    shutil.copyfile(out / "docs" / "README.md", out / "docs" / "index.md")
     (out / "spec").mkdir(exist_ok=True)
     for name in SPEC:
         src = ROOT / "_doc_arch" / name
