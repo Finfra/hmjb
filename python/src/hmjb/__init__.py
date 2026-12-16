@@ -20,6 +20,6 @@ from .conv import (  # noqa: F401
     to_mid,
 )
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 __all__ = ["ConvError", "Table", "canon", "decode", "encode", "from_ipa", "load_table",
            "parse_mid", "to_mid", "__version__"]

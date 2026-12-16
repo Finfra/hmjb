@@ -27,6 +27,7 @@ def rules(t=h.TABLE):
         "long": sorted(t.long),  # 집합 — 순서 무관
         "lax_of": t.lax_of,
         "long_of_lax": t.long_of_lax,
+        "r_schwa": sorted(t.r_schwa),   # Issue38 — r 끝소리 음절(어ᇐ) 모음 · 집합
     }
 
 

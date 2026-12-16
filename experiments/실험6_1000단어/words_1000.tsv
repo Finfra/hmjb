@@ -7,7 +7,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 6	in	IH0 N	ɪn	ɪn	인	가능
 7	i	AY1	ˈaɪ	aɪ	아이	가능
 8	is	IH1 Z	ˈɪz	ɪz	이ᇫ	가능
-9	for	F AO1 R	fˈɔr	fɔr	ᅗᅩᇐ	가능
+9	for	F AO1 R	fˈɔr	fɔr	ᅗᅩ어ᇐ	가능
 10	that	DH AE1 T	ðˈæt	ðæt	ᄕᅢᇀ	가능
 11	you	Y UW1	jˈu	ju	유	가능
 12	it	IH1 T	ˈɪt	ɪt	잍	가능
@@ -26,10 +26,10 @@ rank	word	arpabet	ipa	mid	hmjb	status
 25	but	B AH1 T	bˈʌt	bʌt	벝	가능
 26	from	F R AH1 M	frˈʌm	frʌm	ᅗᆞᄙᅥᆷ	가능
 27	my	M AY1	mˈaɪ	maɪ	마이	가능
-28	or	AO1 R	ˈɔr	ɔr	오ᇐ	가능
+28	or	AO1 R	ˈɔr	ɔr	오어ᇐ	가능
 29	we	W IY1	wˈi	wi	위	가능
 30	an	AE1 N	ˈæn	æn	앤	가능
-31	your	Y AO1 R	jˈɔr	jɔr	요ᇐ	가능
+31	your	Y AO1 R	jˈɔr	jɔr	요어ᇐ	가능
 32	all	AO1 L	ˈɔl	ɔl	올	가능
 33	so	S OW1	sˈoʊ	soʊ	소우	가능
 34	his	HH IH1 Z	hˈɪz	hɪz	히ᇫ	가능
@@ -47,14 +47,14 @@ rank	word	arpabet	ipa	mid	hmjb	status
 46	what	W AH1 T	wˈʌt	wʌt	웥	가능
 47	has	HH AE1 Z	hˈæz	hæz	해ᇫ	가능
 48	when	W EH1 N	wˈen	wen	웬	가능
-49	more	M AO1 R	mˈɔr	mɔr	모ᇐ	가능
+49	more	M AO1 R	mˈɔr	mɔr	모어ᇐ	가능
 50	do	D UW1	dˈu	du	두	가능
 51	no	N OW1	nˈoʊ	noʊ	노우	가능
 52	were	W ER1	wˈɜr	wɜr	워ᇐ	가능
 53	who	HH UW1	hˈu	hu	후	가능
 54	had	HH AE1 D	hˈæd	hæd	핻	가능
-55	their	DH EH1 R	ðˈer	ðer	ᄕᅦᇐ	가능
-56	there	DH EH1 R	ðˈer	ðer	ᄕᅦᇐ	가능
+55	their	DH EH1 R	ðˈer	ðer	ᄕᅦ어ᇐ	가능
+56	there	DH EH1 R	ðˈer	ðer	ᄕᅦ어ᇐ	가능
 57	her	HH ER1	hˈɜr	hɜr	ᄒힻᇐ	가능
 58	which	W IH1 CH	wˈɪʧ	wɪʧ	윛	가능
 59	time	T AY1 M	tˈaɪm	taɪm	타임	가능
@@ -100,23 +100,23 @@ rank	word	arpabet	ipa	mid	hmjb	status
 99	most	M OW1 S T	mˈoʊst	moʊst	모웃ᄐᆞ	가능
 100	much	M AH1 CH	mˈʌʧ	mʌʧ	멏	가능
 101	very	V EH1 R IY0	vˈeri	ˈve-ri	ᄫᅦᄙᅵ	가능
-102	where	W EH1 R	wˈer	wer	웨ᇐ	가능
+102	where	W EH1 R	wˈer	wer	웨어ᇐ	가능
 103	even	IY1 V IH0 N	ˈivɪn	ˈi-vɪn	이ᄫᅵᆫ	가능
 104	should	SH UH1 D	ʃˈʊd	ʃʊd	ᄻᅮᆮ	가능
 105	may	M EY1	mˈeɪ	meɪ	메이	가능
-106	here	HH IY1 R	hˈir	hir	히ᄙᆞ	가능
+106	here	HH IY1 R	hˈir	hir	히어ᇐ	가능
 107	need	N IY1 D	nˈid	nid	니ᄃᆞ	가능
 108	really	R IH1 L IY0	rˈɪli	ˈrɪ-li	ᄙᅵ리	가능
 109	did	D IH1 D	dˈɪd	dɪd	딛	가능
 110	right	R AY1 T	rˈaɪt	raɪt	ᄙᅡ잍	가능
 111	work	W ER1 K	wˈɜrk	wɜrk	워ᇐᄏᆞ	가능
-112	year	Y IH1 R	jˈɪr	jɪr	ᅌᅵᇐ	가능
-113	years	Y IH1 R Z	jˈɪrz	jɪrz	ᅌᅵᇐᅀᆞ	가능
+112	year	Y IH1 R	jˈɪr	jɪr	ᅌᅵ어ᇐ	가능
+113	years	Y IH1 R Z	jˈɪrz	jɪrz	ᅌᅵ어ᇐᅀᆞ	가능
 114	being	B IY1 IH0 NG	bˈiɪŋ	ˈbi-ɪŋ	비잉	가능
 115	day	D EY1	dˈeɪ	deɪ	데이	가능
 116	too	T UW1	tˈu	tu	투	가능
 117	going	G OW1 IH0 NG	gˈoʊɪŋ	ˈgoʊ-ɪŋ	고우잉	가능
-118	before	B IH0 F AO1 R	bɪfˈɔr	bɪ-ˈfɔr	비ᅗᅩᇐ	가능
+118	before	B IH0 F AO1 R	bɪfˈɔr	bɪ-ˈfɔr	비ᅗᅩ어ᇐ	가능
 119	off	AO1 F	ˈɔf	ɔf	오ᇴ	가능
 120	why	W AY1	wˈaɪ	waɪ	와이	가능
 121	made	M EY1 D	mˈeɪd	meɪd	메읻	가능
@@ -186,7 +186,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 185	show	SH OW1	ʃˈoʊ	ʃoʊ	ᄻᅩ우	가능
 186	big	B IH1 G	bˈɪg	bɪg	빅	가능
 187	feel	F IY1 L	fˈil	fil	ᅗᅵᄅᆞ	가능
-188	sure	SH UH1 R	ʃˈʊr	ʃʊr	ᄻᅮᇐ	가능
+188	sure	SH UH1 R	ʃˈʊr	ʃʊr	ᄻᅮ어ᇐ	가능
 189	team	T IY1 M	tˈim	tim	티ᄆᆞ	가능
 190	ever	EH1 V ER0	ˈevər	ˈe-vər	에ᄫᅥᇐ	가능
 191	family	F AE1 M AH0 L IY0	fˈæməli	ˈfæ-mə-li	ᅗᅢ머리	가능
@@ -229,7 +229,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 228	top	T AA1 P	tˈɑp	tɑp	탚	가능
 229	women	W IH1 M AH0 N	wˈɪmən	ˈwɪ-mən	위먼	가능
 230	business	B IH1 Z N AH0 S	bˈɪznəs	ˈbɪz-nəs	비ᇫ넛	가능
-231	care	K EH1 R	kˈer	ker	케ᇐ	가능
+231	care	K EH1 R	kˈer	ker	케어ᇐ	가능
 232	start	S T AA1 R T	stˈɑrt	stɑrt	ᄉᆞ타ᇐᄐᆞ	가능
 233	system	S IH1 S T AH0 M	sˈɪstəm	ˈsɪ-stəm	시ᄉᆞ텀	가능
 234	times	T AY1 M Z	tˈaɪmz	taɪmz	타임ᅀᆞ	가능
@@ -251,11 +251,11 @@ rank	word	arpabet	ipa	mid	hmjb	status
 250	told	T OW1 L D	tˈoʊld	toʊld	토울ᄃᆞ	가능
 251	yet	Y EH1 T	jˈet	jet	옡	가능
 252	bad	B AE1 D	bˈæd	bæd	밷	가능
-253	four	F AO1 R	fˈɔr	fɔr	ᅗᅩᇐ	가능
+253	four	F AO1 R	fˈɔr	fɔr	ᅗᅩ어ᇐ	가능
 254	hard	HH AA1 R D	hˈɑrd	hɑrd	하ᇐᄃᆞ	가능
 255	mean	M IY1 N	mˈin	min	미ᄂᆞ	가능
 256	once	W AH1 N S	wˈʌns	wʌns	원ᄉᆞ	가능
-257	support	S AH0 P AO1 R T	səpˈɔrt	sə-ˈpɔrt	서포ᇐᄐᆞ	가능
+257	support	S AH0 P AO1 R T	səpˈɔrt	sə-ˈpɔrt	서포어ᇐᄐᆞ	가능
 258	tell	T EH1 L	tˈel	tel	텔	가능
 259	including	IH2 N K L UW1 D IH0 NG	ˌɪnklˈudɪŋ	ˌɪn-ˈklu-dɪŋ	인ᄏᆞ루딩	가능
 260	music	M Y UW1 Z IH0 K	mjˈuzɪk	ˈmju-zɪk	뮤ᅀᅵᆿ	가능
@@ -286,7 +286,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 285	later	L EY1 T ER0	lˈeɪtər	ˈleɪ-tər	레이터ᇐ	가능
 286	less	L EH1 S	lˈes	les	렛	가능
 287	line	L AY1 N	lˈaɪn	laɪn	라인	가능
-288	order	AO1 R D ER0	ˈɔrdər	ˈɔr-dər	오ᇐ더ᇐ	가능
+288	order	AO1 R D ER0	ˈɔrdər	ˈɔr-dər	오어ᇐ더ᇐ	가능
 289	party	P AA1 R T IY0	pˈɑrti	ˈpɑr-ti	파ᇐ티	가능
 290	run	R AH1 N	rˈʌn	rʌn	ᄙᅥᆫ	가능
 291	says	S EH1 Z	sˈez	sez	세ᇫ	가능
@@ -308,7 +308,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 307	law	L AO1	lˈɔ	lɔ	로	가능
 308	makes	M EY1 K S	mˈeɪks	meɪks	메잌ᄉᆞ	가능
 309	together	T AH0 G EH1 DH ER0	təgˈeðər	tə-ˈge-ðər	터게ᄕᅥᇐ	가능
-310	war	W AO1 R	wˈɔr	wɔr	워ᇐ	가능
+310	war	W AO1 R	wˈɔr	wɔr	워어ᇐ	가능
 311	whole	HH OW1 L	hˈoʊl	hoʊl	호울	가능
 312	car	K AA1 R	kˈɑr	kɑr	카ᇐ	가능
 313	face	F EY1 S	fˈeɪs	feɪs	ᅗᅦ잇	가능
@@ -319,11 +319,11 @@ rank	word	arpabet	ipa	mid	hmjb	status
 318	president	P R EH1 Z AH0 D EH2 N T	prˈezədˌent	ˈpre-zə-ˌdent	ᄑᆞᄙᅦᅀᅥ덴ᄐᆞ	가능
 319	story	S T AO1 R IY0	stˈɔri	ˈstɔ-ri	ᄉᆞ토ᄙᅵ	가능
 320	working	W ER1 K IH0 NG	wˈɜrkɪŋ	ˈwɜr-kɪŋ	워ᇐ킹	가능
-321	course	K AO1 R S	kˈɔrs	kɔrs	코ᇐᄉᆞ	가능
+321	course	K AO1 R S	kˈɔrs	kɔrs	코어ᇐᄉᆞ	가능
 322	games	G EY1 M Z	gˈeɪmz	geɪmz	게임ᅀᆞ	가능
 323	health	HH EH1 L TH	hˈelθ	helθ	헬ᅛᆞ	가능
 324	hope	HH OW1 P	hˈoʊp	hoʊp	호웊	가능
-325	important	IH2 M P AO1 R T AH0 N T	ˌɪmpˈɔrtənt	ˌɪm-ˈpɔr-tənt	임포ᇐ턴ᄐᆞ	가능
+325	important	IH2 M P AO1 R T AH0 N T	ˌɪmpˈɔrtənt	ˌɪm-ˈpɔr-tənt	임포어ᇐ턴ᄐᆞ	가능
 326	least	L IY1 S T	lˈist	list	리ᄉᆞᄐᆞ	가능
 327	means	M IY1 N Z	mˈinz	minz	미ᄂᆞᅀᆞ	가능
 328	news	N UW1 Z	nˈuz	nuz	누ᅀᆞ	가능
@@ -343,7 +343,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 342	others	AH1 DH ER0 Z	ˈʌðərz	ˈʌ-ðərz	어ᄕᅥᇐᅀᆞ	가능
 343	social	S OW1 SH AH0 L	sˈoʊʃəl	ˈsoʊ-ʃəl	소우ᄻᅥᆯ	가능
 344	talk	T AO1 K	tˈɔk	tɔk	톸	가능
-345	court	K AO1 R T	kˈɔrt	kɔrt	코ᇐᄐᆞ	가능
+345	court	K AO1 R T	kˈɔrt	kɔrt	코어ᇐᄐᆞ	가능
 346	fact	F AE1 K T	fˈækt	fækt	ᅗᅢᆿᄐᆞ	가능
 347	given	G IH1 V AH0 N	gˈɪvən	ˈgɪ-vən	기ᄫᅥᆫ	가능
 348	guys	G AY1 Z	gˈaɪz	gaɪz	가이ᇫ	가능
@@ -388,7 +388,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 387	matter	M AE1 T ER0	mˈætər	ˈmæ-tər	매터ᇐ	가능
 388	pretty	P R IH1 T IY0	prˈɪti	ˈprɪ-ti	ᄑᆞᄙᅵ티	가능
 389	remember	R IH0 M EH1 M B ER0	rɪmˈembər	rɪ-ˈmem-bər	ᄙᅵ멤버ᇐ	가능
-390	air	EH1 R	ˈer	er	에ᇐ	가능
+390	air	EH1 R	ˈer	er	에어ᇐ	가능
 391	bit	B IH1 T	bˈɪt	bɪt	빝	가능
 392	friend	F R EH1 N D	frˈend	frend	ᅗᆞᄙᅦᆫᄃᆞ	가능
 393	hit	HH IH1 T	hˈɪt	hɪt	힡	가능
@@ -399,7 +399,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 398	saying	S EY1 IH0 NG	sˈeɪɪŋ	ˈseɪ-ɪŋ	세이잉	가능
 399	understand	AH2 N D ER0 S T AE1 N D	ˌʌndərstˈænd	ˌʌn-dər-ˈstænd	언더ᇐᄉᆞ탠ᄃᆞ	가능
 400	yeah	Y AE1	jˈæ	jæ	얘	가능
-401	york	Y AO1 R K	jˈɔrk	jɔrk	요ᇐᄏᆞ	가능
+401	york	Y AO1 R K	jˈɔrk	jɔrk	요어ᇐᄏᆞ	가능
 402	class	K L AE1 S	klˈæs	klæs	ᄏᆞ랫	가능
 403	close	K L OW1 S	klˈoʊs	kloʊs	ᄏᆞ로웃	가능
 404	comes	K AH1 M Z	kˈʌmz	kʌmz	컴ᅀᆞ	가능
@@ -425,7 +425,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 424	data	D EY1 T AH0	dˈeɪtə	ˈdeɪ-tə	데이터	가능
 425	late	L EY1 T	lˈeɪt	leɪt	레잍	가능
 426	leave	L IY1 V	lˈiv	liv	리ᄫᆞ	가능
-427	north	N AO1 R TH	nˈɔrθ	nɔrθ	노ᇐᅛᆞ	가능
+427	north	N AO1 R TH	nˈɔrθ	nɔrθ	노어ᇐᅛᆞ	가능
 428	saw	S AO1	sˈɔ	sɔ	소	가능
 429	special	S P EH1 SH AH0 L	spˈeʃəl	ˈspe-ʃəl	ᄉᆞ페ᄻᅥᆯ	가능
 430	watch	W AA1 CH	wˈɑʧ	wɑʧ	왗	가능
@@ -435,9 +435,9 @@ rank	word	arpabet	ipa	mid	hmjb	status
 434	light	L AY1 T	lˈaɪt	laɪt	라잍	가능
 435	low	L OW1	lˈoʊ	loʊ	로우	가능
 436	million	M IH1 L Y AH0 N	mˈɪljən	ˈmɪ-ljən	미련	가능
-437	morning	M AO1 R N IH0 NG	mˈɔrnɪŋ	ˈmɔr-nɪŋ	모ᇐ닝	가능
+437	morning	M AO1 R N IH0 NG	mˈɔrnɪŋ	ˈmɔr-nɪŋ	모어ᇐ닝	가능
 438	police	P AH0 L IY1 S	pəlˈis	pə-ˈlis	퍼리ᄉᆞ	가능
-439	short	SH AO1 R T	ʃˈɔrt	ʃɔrt	ᄻᅩᇐᄐᆞ	가능
+439	short	SH AO1 R T	ʃˈɔrt	ʃɔrt	ᄻᅩ어ᇐᄐᆞ	가능
 440	stay	S T EY1	stˈeɪ	steɪ	ᄉᆞ테이	가능
 441	taken	T EY1 K AH0 N	tˈeɪkən	ˈteɪ-kən	테이컨	가능
 442	age	EY1 JH	ˈeɪʤ	eɪʤ	에잊	가능
@@ -446,7 +446,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 445	rather	R AE1 DH ER0	rˈæðər	ˈræ-ðər	ᄙᅢᄕᅥᇐ	가능
 446	reason	R IY1 Z AH0 N	rˈizən	ˈri-zən	ᄙᅵᅀᅥᆫ	가능
 447	red	R EH1 D	rˈed	red	ᄙᅦᆮ	가능
-448	report	R IY0 P AO1 R T	ripˈɔrt	ri-ˈpɔrt	ᄙᅵ포ᇐᄐᆞ	가능
+448	report	R IY0 P AO1 R T	ripˈɔrt	ri-ˈpɔrt	ᄙᅵ포어ᇐᄐᆞ	가능
 449	soon	S UW1 N	sˈun	sun	수ᄂᆞ	가능
 450	third	TH ER1 D	θˈɜrd	θɜrd	ᅛힻᇐᄃᆞ	가능
 451	turn	T ER1 N	tˈɜrn	tɜrn	ᄐힻᇐᄂᆞ	가능
@@ -454,7 +454,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 453	among	AH0 M AH1 NG	əmˈʌŋ	ə-ˈmʌŋ	어멍	가능
 454	check	CH EH1 K	ʧˈek	ʧek	쳌	가능
 455	development	D IH0 V EH1 L AH0 P M AH0 N T	dɪvˈeləpmənt	dɪ-ˈve-ləp-mənt	디ᄫᅦ렆먼ᄐᆞ	가능
-456	form	F AO1 R M	fˈɔrm	fɔrm	ᅗᅩᇐᄆᆞ	가능
+456	form	F AO1 R M	fˈɔrm	fɔrm	ᅗᅩ어ᇐᄆᆞ	가능
 457	further	F ER1 DH ER0	fˈɜrðər	ˈfɜr-ðər	ᅗힻᇐᄕᅥᇐ	가능
 458	heart	HH AA1 R T	hˈɑrt	hɑrt	하ᇐᄐᆞ	가능
 459	minutes	M IH1 N AH0 T S	mˈɪnəts	ˈmɪ-nəts	미넡ᄉᆞ	가능
@@ -478,7 +478,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 477	easy	IY1 Z IY0	ˈizi	ˈi-zi	이ᅀᅵ	가능
 478	gonna	G AA1 N AH0	gˈɑnə	ˈgɑ-nə	가너	가능
 479	market	M AA1 R K AH0 T	mˈɑrkət	ˈmɑr-kət	마ᇐ컽	가능
-480	near	N IH1 R	nˈɪr	nɪr	니ᇐ	가능
+480	near	N IH1 R	nˈɪr	nɪr	니어ᇐ	가능
 481	non	N AA1 N	nˈɑn	nɑn	난	가능
 482	plan	P L AE1 N	plˈæn	plæn	ᄑᆞ랜	가능
 483	political	P AH0 L IH1 T AH0 K AH0 L	pəlˈɪtəkəl	pə-ˈlɪ-tə-kəl	퍼리터컬	가능
@@ -487,11 +487,11 @@ rank	word	arpabet	ipa	mid	hmjb	status
 486	talking	T AO1 K IH0 NG	tˈɔkɪŋ	ˈtɔ-kɪŋ	토킹	가능
 487	west	W EH1 S T	wˈest	west	웻ᄐᆞ	가능
 488	works	W ER1 K S	wˈɜrks	wɜrks	워ᇐᄏᆞᄉᆞ	가능
-489	according	AH0 K AO1 R D IH0 NG	əkˈɔrdɪŋ	ə-ˈkɔr-dɪŋ	어코ᇐ딩	가능
+489	according	AH0 K AO1 R D IH0 NG	əkˈɔrdɪŋ	ə-ˈkɔr-dɪŋ	어코어ᇐ딩	가능
 490	available	AH0 V EY1 L AH0 B AH0 L	əvˈeɪləbəl	ə-ˈveɪ-lə-bəl	어ᄫᅦ이러벌	가능
 491	education	EH2 JH AH0 K EY1 SH AH0 N	ˌeʤəkˈeɪʃən	ˌe-ʤə-ˈkeɪ-ʃən	에저케이ᄻᅥᆫ	가능
 492	final	F AY1 N AH0 L	fˈaɪnəl	ˈfaɪ-nəl	ᅗᅡ이널	가능
-493	former	F AO1 R M ER0	fˈɔrmər	ˈfɔr-mər	ᅗᅩᇐ머ᇐ	가능
+493	former	F AO1 R M ER0	fˈɔrmər	ˈfɔr-mər	ᅗᅩ어ᇐ머ᇐ	가능
 494	front	F R AH1 N T	frˈʌnt	frʌnt	ᅗᆞᄙᅥᆫᄐᆞ	가능
 495	kids	K IH1 D Z	kˈɪdz	kɪdz	킫ᅀᆞ	가능
 496	list	L IH1 S T	lˈɪst	lɪst	릿ᄐᆞ	가능
@@ -519,7 +519,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 518	word	W ER1 D	wˈɜrd	wɜrd	워ᇐᄃᆞ	가능
 519	across	AH0 K R AO1 S	əkrˈɔs	ə-ˈkrɔs	어ᄏᆞᄙᅩᆺ	가능
 520	action	AE1 K SH AH0 N	ˈækʃən	ˈæk-ʃən	앸ᄻᅥᆫ	가능
-521	clear	K L IH1 R	klˈɪr	klɪr	ᄏᆞ리ᇐ	가능
+521	clear	K L IH1 R	klˈɪr	klɪr	ᄏᆞ리어ᇐ	가능
 522	gave	G EY1 V	gˈeɪv	geɪv	게이ᇦ	가능
 523	gets	G EH1 T S	gˈets	gets	겥ᄉᆞ	가능
 524	himself	HH IH0 M S EH1 L F	hɪmsˈelf	hɪm-ˈself	힘셀ᅗᆞ	가능
@@ -528,7 +528,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 527	self	S EH1 L F	sˈelf	self	셀ᅗᆞ	가능
 528	students	S T UW1 D AH0 N T S	stˈudənts	ˈstu-dənts	ᄉᆞ투던ᄐᆞᄉᆞ	가능
 529	words	W ER1 D Z	wˈɜrdz	wɜrdz	워ᇐᄃᆞᅀᆞ	가능
-530	board	B AO1 R D	bˈɔrd	bɔrd	보ᇐᄃᆞ	가능
+530	board	B AO1 R D	bˈɔrd	bɔrd	보어ᇐᄃᆞ	가능
 531	cost	K AA1 S T	kˈɑst	kɑst	캇ᄐᆞ	가능
 532	cut	K AH1 T	kˈʌt	kʌt	컽	가능
 533	dr	D R AY1 V	drˈaɪv	draɪv	ᄃᆞᄙᅡ이ᇦ	가능
@@ -548,8 +548,8 @@ rank	word	arpabet	ipa	mid	hmjb	status
 547	energy	EH1 N ER0 JH IY0	ˈenərʤi	ˈe-nər-ʤi	에너ᇐ지	가능
 548	fight	F AY1 T	fˈaɪt	faɪt	ᅗᅡ잍	가능
 549	fine	F AY1 N	fˈaɪn	faɪn	ᅗᅡ인	가능
-550	force	F AO1 R S	fˈɔrs	fɔrs	ᅗᅩᇐᄉᆞ	가능
-551	hear	HH IY1 R	hˈir	hir	히ᄙᆞ	가능
+550	force	F AO1 R S	fˈɔrs	fɔrs	ᅗᅩ어ᇐᄉᆞ	가능
+551	hear	HH IY1 R	hˈir	hir	히어ᇐ	가능
 552	issue	IH1 SH UW0	ˈɪʃu	ˈɪ-ʃu	이ᄻᅮ	가능
 553	played	P L EY1 D	plˈeɪd	pleɪd	ᄑᆞ레읻	가능
 554	points	P OY1 N T S	pˈɔɪnts	pɔɪnts	포인ᄐᆞᄉᆞ	가능
@@ -584,7 +584,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 583	parents	P EH1 R AH0 N T S	pˈerənts	ˈpe-rənts	페ᄙᅥᆫᄐᆞᄉᆞ	가능
 584	period	P IH1 R IY0 AH0 D	pˈɪriəd	ˈpɪ-ri-əd	피ᄙᅵ얻	가능
 585	position	P AH0 Z IH1 SH AH0 N	pəzˈɪʃən	pə-ˈzɪ-ʃən	퍼ᅀᅵᄻᅥᆫ	가능
-586	record	R AH0 K AO1 R D	rəkˈɔrd	rə-ˈkɔrd	ᄙᅥ코ᇐᄃᆞ	가능
+586	record	R AH0 K AO1 R D	rəkˈɔrd	rə-ˈkɔrd	ᄙᅥ코어ᇐᄃᆞ	가능
 587	similar	S IH1 M AH0 L ER0	sˈɪmələr	ˈsɪ-mə-lər	시머러ᇐ	가능
 588	total	T OW1 T AH0 L	tˈoʊtəl	ˈtoʊ-təl	토우털	가능
 589	above	AH0 B AH1 V	əbˈʌv	ə-ˈbʌv	어버ᇦ	가능
@@ -600,7 +600,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 599	perfect	P ER0 F EH1 K T	pərfˈekt	pər-ˈfekt	퍼ᇐᅗᅦᆿᄐᆞ	가능
 600	personal	P ER1 S IH0 N AH0 L	pˈɜrsɪnəl	ˈpɜr-sɪ-nəl	ᄑힻᇐ시널	가능
 601	security	S IH0 K Y UH1 R AH0 T IY0	sɪkjˈʊrəti	sɪ-ˈkjʊ-rə-ti	시큐ᄙᅥ티	가능
-602	share	SH EH1 R	ʃˈer	ʃer	ᄻᅦᇐ	가능
+602	share	SH EH1 R	ʃˈer	ʃer	ᄻᅦ어ᇐ	가능
 603	st	S T R IY1 T	strˈit	strit	ᄉᆞᄐᆞᄙᅵᄐᆞ	가능
 604	tv	T IY1 V IY1	tˈivˈi	ˈti-ˈvi	티ᄫᅵ	가능
 605	won	W AH1 N	wˈʌn	wʌn	원	가능
@@ -671,7 +671,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 670	movie	M UW1 V IY0	mˈuvi	ˈmu-vi	무ᄫᅵ	가능
 671	original	ER0 IH1 JH AH0 N AH0 L	ərˈɪʤənəl	ə-ˈrɪ-ʤə-nəl	어ᄙᅵ저널	가능
 672	park	P AA1 R K	pˈɑrk	pɑrk	파ᇐᄏᆞ	가능
-673	performance	P ER0 F AO1 R M AH0 N S	pərfˈɔrməns	pər-ˈfɔr-məns	퍼ᇐᅗᅩᇐ먼ᄉᆞ	가능
+673	performance	P ER0 F AO1 R M AH0 N S	pərfˈɔrməns	pər-ˈfɔr-məns	퍼ᇐᅗᅩ어ᇐ먼ᄉᆞ	가능
 674	press	P R EH1 S	prˈes	pres	ᄑᆞᄙᅦᆺ	가능
 675	received	R AH0 S IY1 V D	rəsˈivd	rə-ˈsivd	ᄙᅥ시ᄫᆞᄃᆞ	가능
 676	role	R OW1 L	rˈoʊl	roʊl	ᄙᅩ울	가능
@@ -695,7 +695,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 694	relationship	R IY0 L EY1 SH AH0 N SH IH2 P	rilˈeɪʃənʃˌɪp	ri-ˈleɪ-ʃən-ˌʃɪp	ᄙᅵ레이ᄻᅥᆫᄻᅵᇁ	가능
 695	september	S EH0 P T EH1 M B ER0	septˈembər	sep-ˈtem-bər	셒템버ᇐ	가능
 696	sound	S AW1 N D	sˈaʊnd	saʊnd	사운ᄃᆞ	가능
-697	source	S AO1 R S	sˈɔrs	sɔrs	소ᇐᄉᆞ	가능
+697	source	S AO1 R S	sˈɔrs	sɔrs	소어ᇐᄉᆞ	가능
 698	usually	Y UW1 ZH AH0 W AH0 L IY0	jˈuʒəwəli	ˈju-ʒə-wə-li	유ᅍᅥ워리	가능
 699	value	V AE1 L Y UW0	vˈælju	ˈvæ-lju	ᄫᅢ류	가능
 700	evidence	EH1 V AH0 D AH0 N S	ˈevədəns	ˈe-və-dəns	에ᄫᅥ던ᄉᆞ	가능
@@ -735,7 +735,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 734	central	S EH1 N T R AH0 L	sˈentrəl	ˈsen-trəl	센ᄐᆞᄙᅥᆯ	가능
 735	changes	CH EY1 N JH AH0 Z	ʧˈeɪnʤəz	ˈʧeɪn-ʤəz	체인저ᇫ	가능
 736	england	IH1 NG G L AH0 N D	ˈɪŋglənd	ˈɪŋ-glənd	잉ᄀᆞ런ᄃᆞ	가능
-737	forward	F AO1 R W ER0 D	fˈɔrwərd	ˈfɔr-wərd	ᅗᅩᇐ워ᇐᄃᆞ	가능
+737	forward	F AO1 R W ER0 D	fˈɔrwərd	ˈfɔr-wərd	ᅗᅩ어ᇐ워ᇐᄃᆞ	가능
 738	groups	G R UW1 P S	grˈups	grups	ᄀᆞᄙᅮᄑᆞᄉᆞ	가능
 739	hey	HH EY1	hˈeɪ	heɪ	헤이	가능
 740	key	K IY1	kˈi	ki	키	가능
@@ -779,7 +779,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 778	involved	IH2 N V AA1 L V D	ˌɪnvˈɑlvd	ˌɪn-ˈvɑlvd	인ᄫᅡᆯᄫᆞᄃᆞ	가능
 779	itself	IH2 T S EH1 L F	ˌɪtsˈelf	ˌɪt-ˈself	잍셀ᅗᆞ	가능
 780	language	L AE1 NG G W AH0 JH	lˈæŋgwəʤ	ˈlæŋ-gwəʤ	랭궞	가능
-781	lord	L AO1 R D	lˈɔrd	lɔrd	로ᇐᄃᆞ	가능
+781	lord	L AO1 R D	lˈɔrd	lɔrd	로어ᇐᄃᆞ	가능
 782	november	N OW0 V EH1 M B ER0	noʊvˈembər	noʊ-ˈvem-bər	노우ᄫᅦᆷ버ᇐ	가능
 783	oil	OY1 L	ˈɔɪl	ɔɪl	오일	가능
 784	related	R IH0 L EY1 T IH0 D	rɪlˈeɪtɪd	rɪ-ˈleɪ-tɪd	ᄙᅵ레이틷	가능
@@ -790,7 +790,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 789	add	AE1 D	ˈæd	æd	앧	가능
 790	article	AA1 R T AH0 K AH0 L	ˈɑrtəkəl	ˈɑr-tə-kəl	아ᇐ터컬	가능
 791	attack	AH0 T AE1 K	ətˈæk	ə-ˈtæk	어탴	가능
-792	born	B AO1 R N	bˈɔrn	bɔrn	보ᇐᄂᆞ	가능
+792	born	B AO1 R N	bˈɔrn	bɔrn	보어ᇐᄂᆞ	가능
 793	damn	D AE1 M	dˈæm	dæm	댐	가능
 794	decided	D IH2 S AY1 D IH0 D	dˌɪsˈaɪdɪd	ˌdɪ-ˈsaɪ-dɪd	디사이딛	가능
 795	decision	D IH0 S IH1 ZH AH0 N	dɪsˈɪʒən	dɪ-ˈsɪ-ʒən	디시ᅍᅥᆫ	가능
@@ -801,7 +801,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 800	kill	K IH1 L	kˈɪl	kɪl	킬	가능
 801	met	M EH1 T	mˈet	met	멭	가능
 802	perhaps	P ER0 HH AE1 P S	pərhˈæps	pər-ˈhæps	퍼ᇐ햎ᄉᆞ	가능
-803	poor	P UW1 R	pˈur	pur	푸ᄙᆞ	가능
+803	poor	P UW1 R	pˈur	pur	푸어ᇐ	가능
 804	release	R IY0 L IY1 S	rilˈis	ri-ˈlis	ᄙᅵ리ᄉᆞ	가능
 805	situation	S IH2 CH UW0 EY1 SH AH0 N	sˌɪʧuˈeɪʃən	ˌsɪ-ʧu-ˈeɪ-ʃən	시추에이ᄻᅥᆫ	가능
 806	technology	T EH0 K N AA1 L AH0 JH IY0	teknˈɑləʤi	tek-ˈnɑ-lə-ʤi	텤나러지	가능
@@ -815,13 +815,13 @@ rank	word	arpabet	ipa	mid	hmjb	status
 814	council	K AW1 N S AH0 L	kˈaʊnsəl	ˈkaʊn-səl	카운설	가능
 815	cover	K AH1 V ER0	kˈʌvər	ˈkʌ-vər	커ᄫᅥᇐ	가능
 816	currently	K ER1 AH0 N T L IY0	kˈɜrəntli	ˈkɜ-rənt-li	ᄏힻᄙᅥᆫᄐᆞ리	가능
-817	door	D AO1 R	dˈɔr	dɔr	도ᇐ	가능
+817	door	D AO1 R	dˈɔr	dɔr	도어ᇐ	가능
 818	election	IH0 L EH1 K SH AH0 N	ɪlˈekʃən	ɪ-ˈlek-ʃən	이렠ᄻᅥᆫ	가능
 819	european	Y UH2 R AH0 P IY1 AH0 N	jˌʊrəpˈiən	ˌjʊ-rə-ˈpi-ən	유ᄙᅥ피언	가능
 820	events	IH0 V EH1 N T S	ɪvˈents	ɪ-ˈvents	이ᄫᅦᆫᄐᆞᄉᆞ	가능
 821	financial	F AH0 N AE1 N SH AH0 L	fənˈænʃəl	fə-ˈnæn-ʃəl	ᅗᅥ낸ᄻᅥᆯ	가능
 822	foreign	F AO1 R AH0 N	fˈɔrən	ˈfɔ-rən	ᅗᅩᄙᅥᆫ	가능
-823	hair	HH EH1 R	hˈer	her	헤ᇐ	가능
+823	hair	HH EH1 R	hˈer	her	헤어ᇐ	가능
 824	increase	IH2 N K R IY1 S	ˌɪnkrˈis	ˌɪn-ˈkris	인ᄏᆞᄙᅵᄉᆞ	가능
 825	legal	L IY1 G AH0 L	lˈigəl	ˈli-gəl	리걸	가능
 826	lose	L UW1 Z	lˈuz	luz	루ᅀᆞ	가능
@@ -841,7 +841,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 840	bed	B EH1 D	bˈed	bed	벧	가능
 841	began	B IH0 G AE1 N	bɪgˈæn	bɪ-ˈgæn	비갠	가능
 842	built	B IH1 L T	bˈɪlt	bɪlt	빌ᄐᆞ	가능
-843	career	K ER0 IH1 R	kərˈɪr	kə-ˈrɪr	커ᄙᅵᇐ	가능
+843	career	K ER0 IH1 R	kərˈɪr	kə-ˈrɪr	커ᄙᅵ어ᇐ	가능
 844	changed	CH EY1 N JH D	ʧˈeɪnʤd	ʧeɪnʤd	체인ᄌᆞᄃᆞ	가능
 845	crazy	K R EY1 Z IY0	krˈeɪzi	ˈkreɪ-zi	ᄏᆞᄙᅦ이ᅀᅵ	가능
 846	daily	D EY1 L IY0	dˈeɪli	ˈdeɪ-li	데이리	가능
@@ -880,7 +880,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 879	sea	S IY1	sˈi	si	시	가능
 880	sir	S ER1	sˈɜr	sɜr	ᄉힻᇐ	가능
 881	success	S AH0 K S EH1 S	səksˈes	sək-ˈses	섴셋	가능
-882	towards	T AH0 W AO1 R D Z	təwˈɔrdz	tə-ˈwɔrdz	터워ᇐᄃᆞᅀᆞ	가능
+882	towards	T AH0 W AO1 R D Z	təwˈɔrdz	tə-ˈwɔrdz	터워어ᇐᄃᆞᅀᆞ	가능
 883	waiting	W EY1 T IH0 NG	wˈeɪtɪŋ	ˈweɪ-tɪŋ	웨이팅	가능
 884	ways	W EY1 Z	wˈeɪz	weɪz	웨이ᇫ	가능
 885	access	AE1 K S EH2 S	ˈæksˌes	ˈæk-ˌses	앸셋	가능
@@ -911,7 +911,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 910	dark	D AA1 R K	dˈɑrk	dɑrk	다ᇐᄏᆞ	가능
 911	district	D IH1 S T R IH0 K T	dˈɪstrɪkt	ˈdɪ-strɪkt	디ᄉᆞᄐᆞᄙᅵᆿᄐᆞ	가능
 912	europe	Y UH1 R AH0 P	jˈʊrəp	ˈjʊ-rəp	유ᄙᅥᇁ	가능
-913	george	JH AO1 R JH	ʤˈɔrʤ	ʤɔrʤ	조ᇐᄌᆞ	가능
+913	george	JH AO1 R JH	ʤˈɔrʤ	ʤɔrʤ	조어ᇐᄌᆞ	가능
 914	india	IH1 N D IY0 AH0	ˈɪndiə	ˈɪn-di-ə	인디어	가능
 915	mine	M AY1 N	mˈaɪn	maɪn	마인	가능
 916	minister	M IH1 N AH0 S T ER0	mˈɪnəstər	ˈmɪ-nə-stər	미너ᄉᆞ터ᇐ	가능
@@ -969,7 +969,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 968	required	R IY0 K W AY1 ER0 D	rikwˈaɪərd	ri-ˈkwaɪ-ərd	ᄙᅵ콰이어ᇐᄃᆞ	가능
 969	sales	S EY1 L Z	sˈeɪlz	seɪlz	세일ᅀᆞ	가능
 970	spent	S P EH1 N T	spˈent	spent	ᄉᆞ펜ᄐᆞ	가능
-971	store	S T AO1 R	stˈɔr	stɔr	ᄉᆞ토ᇐ	가능
+971	store	S T AO1 R	stˈɔr	stɔr	ᄉᆞ토어ᇐ	가능
 972	student	S T UW1 D AH0 N T	stˈudənt	ˈstu-dənt	ᄉᆞ투던ᄐᆞ	가능
 973	tomorrow	T AH0 M AA1 R OW2	təmˈɑrˌoʊ	tə-ˈmɑ-ˌroʊ	터마ᄙᅩ우	가능
 974	track	T R AE1 K	trˈæk	træk	ᄐᆞᄙᅢᆿ	가능
@@ -993,7 +993,7 @@ rank	word	arpabet	ipa	mid	hmjb	status
 992	gas	G AE1 S	gˈæs	gæs	갯	가능
 993	island	AY1 L AH0 N D	ˈaɪlənd	ˈaɪ-lənd	아이런ᄃᆞ	가능
 994	moved	M UW1 V D	mˈuvd	muvd	무ᄫᆞᄃᆞ	가능
-995	normal	N AO1 R M AH0 L	nˈɔrməl	ˈnɔr-məl	노ᇐ멀	가능
+995	normal	N AO1 R M AH0 L	nˈɔrməl	ˈnɔr-məl	노어ᇐ멀	가능
 996	plans	P L AE1 N Z	plˈænz	plænz	ᄑᆞ랜ᅀᆞ	가능
 997	population	P AA2 P Y AH0 L EY1 SH AH0 N	pˌɑpjəlˈeɪʃən	ˌpɑ-pjə-ˈleɪ-ʃən	파펴레이ᄻᅥᆫ	가능
 998	potential	P AH0 T EH1 N SH AH0 L	pətˈenʃəl	pə-ˈten-ʃəl	퍼텐ᄻᅥᆯ	가능

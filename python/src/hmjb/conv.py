@@ -41,6 +41,7 @@ class Table:
     long: set = field(default_factory=set)     # 끝소리를 자음+ᆞ 음절로 적는 긴 모음 (Issue14)
     lax_of: dict = field(default_factory=dict)       # 긴·짧은 짝이 나눠 쓰는 중성 -> 짧은 모음 대표 기호
     long_of_lax: dict = field(default_factory=dict)  # 짧은 모음 대표 기호 -> 긴 모음 대표 기호
+    r_schwa: set = field(default_factory=set)        # 첫 끝소리 r 을 «어ᇐ» 글자로 적는 모음 (Issue38 — air 에어ᇐ)
 
     @property
     def symbols(self):
@@ -91,6 +92,7 @@ def rules_dict(t):
         "long": sorted(t.long),  # 집합 — 순서 무관
         "lax_of": t.lax_of,
         "long_of_lax": t.long_of_lax,
+        "r_schwa": sorted(t.r_schwa),  # 집합 — 순서 무관 (Issue38)
     }
 
 
@@ -106,6 +108,7 @@ def table_from_rules(d):
         long=set(d["long"]),
         lax_of=dict(d["lax_of"]),
         long_of_lax=dict(d["long_of_lax"]),
+        r_schwa=set(d.get("r_schwa", [])),
     )
 
 
@@ -136,6 +139,8 @@ def _parse_md(path):
         t.long |= set(longs)
         t.lax_of[_code(c[2])] = t.canon[laxes[0]]
         t.long_of_lax[t.canon[laxes[0]]] = t.canon[longs[0]]
+    for c in _rows(md, "r 끝소리 음절"):
+        t.r_schwa |= set(re.findall(r"`([^`]+)`", c[0]))
     for g in ("w", "j"):
         t.glide[g], t.glide_rep[g] = {}, {}
         for c in _subrows(md, "반모음 합성 중성", f"{g} 합성"):
@@ -163,7 +168,7 @@ def _tbl(t):
 # 중간표기.md 규칙 1 — 변이 기호 통일 (순서 중요: 묶음 기호 먼저)
 VARIANTS = [
     ("t͡ʃ", "ʧ"), ("d͡ʒ", "ʤ"), ("tʃ", "ʧ"), ("dʒ", "ʤ"), ("͡", ""),
-    ("ɡ", "g"), ("ɹ", "r"), ("ɚ", "ər"), ("ɝ", "ɜr"), ("ɛ", "e"), ("ɫ", "l"),
+    ("ɡ", "g"), ("ɹ", "r"), ("ɚ", "ər"), ("ɝ", "ɜr"), ("ɛ", "e"), ("eər", "er"), ("ɫ", "l"),   # eər — GA square /ɛər/ (Issue36)
     ("n̩", "ən"), ("l̩", "əl"), ("m̩", "əm"),
 ]
 # 음소로 되돌리는 값을 기계가 정할 수 없는 음성 기호 — 사람이 음소로 적어야 함
@@ -306,6 +311,11 @@ def _glide(sy, t):
     return g, (t.glide[g][k] if k else None), sy["on"][:-1]   # w+u·ʊ — w 를 적지 않음
 
 
+def _r_schwa(sy, t):
+    """단모음 음절의 첫 끝소리가 r 이고 «r 끝소리 음절» 모음이면 True (Issue38)"""
+    return sy["kind"] == "V" and bool(sy["co"]) and sy["co"][0] == "r" and sy["nuc"] in t.r_schwa
+
+
 def encode_syllable(sy, length=False, stress=False, t=None):
     t = _tbl(t)
     on, v1 = sy["on"], None
@@ -321,8 +331,11 @@ def encode_syllable(sy, length=False, stress=False, t=None):
     else:
         vblocks = [cho + (v1 or t.vow[sy["nuc"]])]
     post = []
-    if sy["co"] and sy["kind"] == "V" and sy["nuc"] in t.long:
-        post = [_onset(c, t) + ARAEA for c in sy["co"]]   # 긴 모음 끝소리 — 받침 없이 (Issue14)
+    if _r_schwa(sy, t):
+        # r 끝소리 음절(Issue38) — ə 군소리 어 + 받침 ᇐ, 나머지 끝소리는 자음+ᆞ (air 에어ᇐ · beard 비어ᇐᄃᆞ)
+        post = [FILLER + t.vow["ə"] + t.cons["r"]["co"]] + [_onset(c, t) + ARAEA for c in sy["co"][1:]]
+    elif sy["co"] and sy["kind"] == "V" and sy["nuc"] in t.long:
+        post = [_onset(c, t) + ARAEA for c in sy["co"]]   # 긴 모음 끝소리(Issue14) — 받침 없이
     elif sy["co"]:
         c0 = sy["co"][0]
         if t.cons[c0]["co"]:
@@ -349,7 +362,9 @@ def canon(mid, stress=False, t=None):
     out = []
     for sy in parse_mid(mid, t):
         on, nuc = sy["on"], t.canon[sy["nuc"]]
-        closed = bool(sy["co"]) and t.cons[sy["co"][0]]["co"] is not None
+        # 받침으로 닫혔는가 — r 끝소리 음절(Issue38)은 모음 글자에 받침이 없어 긴 모음 쪽으로 읽힘
+        rs = _r_schwa(sy, t)
+        closed = bool(sy["co"]) and t.cons[sy["co"][0]]["co"] is not None and not rs
         if nuc in t.long_of_lax and not closed:
             nuc = t.long_of_lax[nuc]   # 받침이 없으면 짧은 모음을 가를 수 없음 (Issue14 «알려진 한계»)
         gl = _glide(sy, t)
@@ -370,6 +385,8 @@ def canon(mid, stress=False, t=None):
             out += [t.long_of_lax[t.lax_of[d1]], next(t.canon[v] for v, j in t.vow.items() if j == v2)]
         else:
             out.append(nuc)
+        if rs:
+            out.append(t.canon["ə"])   # Issue38 — 어ᇐ 의 ə 군소리 (seer/sear 처럼 V-ər 과 같은 음소열)
         out += sy["co"]
     return out
 
@@ -426,7 +443,9 @@ def decode(text, t=None):
             out.append(rev_on[b["L"]])
             prev = None
             continue
-        if (b["L"] == FILLER and prev and prev["T"] is None and b["V"] in rev_v
+        # Issue38 — r 끝소리 음절의 어ᇐ 는 이중모음(eə 에어)에 붙이지 않고 ə r 로 읽음 (air 에어ᇐ)
+        r_syl = b["V"] == t.vow["ə"] and b["T"] == t.cons["r"]["co"]
+        if (b["L"] == FILLER and prev and prev["T"] is None and b["V"] in rev_v and not r_syl
                 and (prev["base"], b["V"]) in rev_d):
             out[-1] = rev_d[(prev["base"], b["V"])]
             prev = None   # 이중모음 뒤에 또 붙지 않음

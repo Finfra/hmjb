@@ -23,6 +23,7 @@ function makeTable(r) {
   const t = {
     cons: r.cons, vow: r.vow, diph: r.diph, canon: r.canon, glide: r.glide, glideRep: r.glide_rep,
     long: new Set(r.long), laxOf: r.lax_of, longOfLax: r.long_of_lax,
+    rSchwa: new Set(r.r_schwa ?? []),   // Issue38 — 첫 끝소리 r 을 «어ᇐ» 글자로 적는 모음 (air 에어ᇐ)
   };
   t.symbols = [...new Set([...Object.keys(t.cons), ...Object.keys(t.vow), ...Object.keys(t.diph)])]
     .sort((a, b) => b.length - a.length);   // 토큰화용 — 긴 기호 먼저
@@ -35,7 +36,7 @@ const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 // 중간표기.md 규칙 1 — 변이 기호 통일 (순서 중요: 묶음 기호 먼저)
 const VARIANTS = [
   ['t͡ʃ', 'ʧ'], ['d͡ʒ', 'ʤ'], ['tʃ', 'ʧ'], ['dʒ', 'ʤ'], ['͡', ''],
-  ['ɡ', 'g'], ['ɹ', 'r'], ['ɚ', 'ər'], ['ɝ', 'ɜr'], ['ɛ', 'e'], ['ɫ', 'l'],
+  ['ɡ', 'g'], ['ɹ', 'r'], ['ɚ', 'ər'], ['ɝ', 'ɜr'], ['ɛ', 'e'], ['eər', 'er'], ['ɫ', 'l'],   // eər — GA square /ɛər/ (Issue36)
   ['n̩', 'ən'], ['l̩', 'əl'], ['m̩', 'əm'],
 ];
 // 음소로 되돌리는 값을 기계가 정할 수 없는 음성 기호 — 사람이 음소로 적어야 함
@@ -156,6 +157,9 @@ function glide(sy, t) {
   return [g, k ? t.glide[g][k] : null, sy.on.slice(0, -1)];   // w+u·ʊ — w 를 적지 않음
 }
 
+/** 단모음 음절의 첫 끝소리가 r 이고 «r 끝소리 음절» 모음이면 true (Issue38) */
+const rSchwa = (sy, t) => sy.kind === 'V' && sy.co.length > 0 && sy.co[0] === 'r' && t.rSchwa.has(sy.nuc);
+
 export function encodeSyllable(sy, { length = false, stress = false } = {}, t = TABLE) {
   let on = sy.on, v1 = null;
   const gl = glide(sy, t);
@@ -170,8 +174,11 @@ export function encodeSyllable(sy, { length = false, stress = false } = {}, t = 
     vblocks = [cho + (v1 ?? t.vow[sy.nuc])];
   }
   let post = [];
-  if (sy.co.length && sy.kind === 'V' && t.long.has(sy.nuc)) {
-    post = sy.co.map((c) => onset(c, t) + ARAEA);   // 긴 모음 끝소리 — 받침 없이
+  if (rSchwa(sy, t)) {
+    // r 끝소리 음절(Issue38) — ə 군소리 어 + 받침 ᇐ, 나머지 끝소리는 자음+ᆞ (air 에어ᇐ · beard 비어ᇐᄃᆞ)
+    post = [FILLER + t.vow['ə'] + t.cons.r.co, ...sy.co.slice(1).map((c) => onset(c, t) + ARAEA)];
+  } else if (sy.co.length && sy.kind === 'V' && t.long.has(sy.nuc)) {
+    post = sy.co.map((c) => onset(c, t) + ARAEA);   // 긴 모음 끝소리(Issue14) — 받침 없이
   } else if (sy.co.length) {
     const c0 = sy.co[0];
     if (t.cons[c0].co) vblocks[vblocks.length - 1] += t.cons[c0].co;
@@ -236,7 +243,9 @@ export function decode(text, t = TABLE) {
   let prev = null;
   for (const b of blocks) {
     if (b.V === ARAEA) { out.push(revOn[b.L]); prev = null; continue; }
-    if (b.L === FILLER && prev && prev.T === null && has(revV, b.V) && has(revD, prev.base + '|' + b.V)) {
+    // Issue38 — r 끝소리 음절의 어ᇐ 는 이중모음(eə 에어)에 붙이지 않고 ə r 로 읽음 (air 에어ᇐ)
+    const rSyl = b.V === t.vow['ə'] && b.T === t.cons.r.co;
+    if (b.L === FILLER && prev && prev.T === null && has(revV, b.V) && !rSyl && has(revD, prev.base + '|' + b.V)) {
       out[out.length - 1] = revD[prev.base + '|' + b.V];
       prev = null;   // 이중모음 뒤에 또 붙지 않음
     } else if (has(revG, b.V)) {

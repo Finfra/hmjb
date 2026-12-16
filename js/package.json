@@ -1,6 +1,6 @@
 {
   "name": "hmjb",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "훈민정발 — IPA(음절 표기) → 훈민정음 조합형 자모 결정론 변환기 (Python hmjb_conv 이식본)",
   "type": "module",
   "main": "hmjb.js",

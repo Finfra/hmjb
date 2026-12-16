@@ -26,7 +26,7 @@ test('1,000단어 + 예제·오류 입력 — to_mid·encode·방점·decode 가
   items.push(
     { ipa: 'ˈfɑːðər' }, { ipa: 'ˌæftərˈnuːn' }, { ipa: 'jes' }, { ipa: 'jɪr' }, { ipa: 'wʊd' },
     { ipa: 'ˈwɔːtər' }, { ipa: 'ˈvɪʒən' }, { ipa: 'straɪk' }, { ipa: 't͡ʃɛk' }, { ipa: 'ˈbʌɾər' },
-    { ipa: 'ˈsɪŋər' }, { ipa: 'ˈɪŋglɪʃ' }, { ipa: 'ʔ' }, { ipa: 'xyz' }, { ipa: 'pst' }, { mid: 'ˈæk-ʧu-əl' }, { mid: 'ŋa' }, { mid: 'ab-c' },
+    { ipa: 'ˈsɪŋər' }, { ipa: 'ˈɪŋglɪʃ' }, { ipa: 'ɛər' }, { ipa: 'kɑrd' }, { ipa: 'bɪrd' }, { ipa: 'ˈsiər' }, { ipa: 'wɔr' }, { mid: 'ˈer-i-ə' }, { ipa: 'ʔ' }, { ipa: 'xyz' }, { ipa: 'pst' }, { mid: 'ˈæk-ʧu-əl' }, { mid: 'ŋa' }, { mid: 'ab-c' },
   );
   const want = py(['cases'], JSON.stringify(items));
   const diffs = [];

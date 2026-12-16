@@ -69,6 +69,10 @@ class TableTest(unittest.TestCase):
         self.assertEqual(T.long, {"i", "iː", "u", "uː"})
         self.assertEqual(T.lax_of, {"\u1175": "ɪ", "\u116e": "ʊ"})
 
+    def test_r_끝소리_어_표(self):
+        # Issue38 — 이 모음 뒤 첫 끝소리 r 은 «어ᇐ» 글자로 (Issue35·37 의 ᄙᆞ 음절 대체) · ɑ 무리는 빠져 받침
+        self.assertEqual(T.r_schwa, set("e ɛ ɪ i iː ʊ u uː ɔ ɔː o ɒ ɒː".split()))
+
     def test_반모음_합성_중성은_현대_자모만(self):
         allowed = {chr(c) for c in range(0x1161, 0x1176)}
         for g in ("w", "j"):
@@ -110,6 +114,13 @@ class ToMidTest(unittest.TestCase):
         self.assertEqual(hc.to_mid("ɡɝl"), "gɜrl")
         self.assertEqual(hc.to_mid("ʧɹɪp"), "ʧrɪp")
         self.assertEqual(hc.to_mid("tʃɪp"), "ʧɪp")
+        # Issue36 — GA square 를 /ɛər/ 로 적어도 er 로 통일 (air — Issue38 뒤 에어ᇐ) · RP 의 r 없는 eə 는 이중모음 그대로
+        self.assertEqual(hc.to_mid("ɛər"), "er")
+        self.assertEqual(hc.to_mid("ˈɛərˌkræft"), "ˈer-ˌkræft")
+        self.assertEqual(hc.to_mid("ˈɛəriə"), "ˈe-ri-ə")
+        self.assertEqual(hc.to_mid("eɚ"), "er")
+        self.assertEqual(hc.to_mid("ˈbeəfeɪst"), "ˈbeə-feɪst")
+        self.assertEqual(hc.encode(hc.to_mid("ɛər")), hc.encode("er"))
 
     def test_1음절은_강세를_적지_않는다(self):
         self.assertEqual(hc.to_mid("ˈkæt"), "kæt")
@@ -147,7 +158,7 @@ class EncodeTest(unittest.TestCase):
         ("kəm-ˈpju-tər", "컴퓨\u1110\u1165\u11d0"),
         ("wʊd", "욷"),
         ("jʌŋ", "영"),
-        ("jɪr", "\u114c\u1175\u11d0"),   # j+i·ɪ 만 ᅌ 유지 (ear 와 가름)
+        ("jɪr", "\u114c\u1175\u110b\u1165\u11d0"),   # j+i·ɪ 만 ᅌ 유지 (ear 와 가름) · Issue38 ɪr 어ᇐ
         # Issue14 — 긴 모음(i·u) 뒤 끝소리는 자음+ᆞ 음절, 짧은 모음(ɪ·ʊ) 뒤는 받침
         ("ʃip", "\u113b\u1175\u1111\u119e"),
         ("ʃɪp", "\u113b\u1175\u11c1"),
@@ -163,11 +174,31 @@ class EncodeTest(unittest.TestCase):
         # Issue15 — w·j 합성 뒤에도 긴 모음 끝소리 (wick 윜 / week 위ᄏᆞ)
         ("wɪk", "윜"),
         ("wɪð", "\u110b\u1171\u11c6"),
-        ("jʊr", "\u110b\u1172\u11d0"),
-        ("jur", "유\u1119\u119e"),
+        ("jʊr", "유\u110b\u1165\u11d0"),   # Issue38 — ʊr 도 어ᇐ (jur 와 같아짐)
+        ("jur", "유\u110b\u1165\u11d0"),
         # Issue17 — 어중에서도 앞 자음 없는 j 합성은 ᄋ (lawyer 로여ᇐ)
         ("ˈlɔ-jər", "로\u110b\u1167\u11d0"),
         ("ju", "유"),
+        # Issue38 — GA /er/(square) 의 r 끝소리는 ə 군소리 어 + 받침 ᇐ (air 에어ᇐ) · e 의 다른 끝소리는 그대로 받침
+        ("er", "에\u110b\u1165\u11d0"),
+        ("ker", "케\u110b\u1165\u11d0"),
+        ("wer", "웨\u110b\u1165\u11d0"),
+        ("erd", "에\u110b\u1165\u11d0\u1103\u119e"),
+        ("ˈer-i-ə", "에\u110b\u1165\u11d0이어"),
+        ("bed", "벧"),
+        ("ˈve-ri", "\u112b\u1166\u1119\u1175"),
+        # Issue38 — ɪr·ʊr·ɔr 도 어ᇐ · 긴 모음 ir·ur 도 같음 · ɑr 은 받침 ᇐ · ɜr·ər·이중모음 뒤 r 은 받침 그대로
+        ("nɪr", "니\u110b\u1165\u11d0"),
+        ("nir", "니\u110b\u1165\u11d0"),
+        ("tʊr", "투\u110b\u1165\u11d0"),
+        ("mɔr", "모\u110b\u1165\u11d0"),
+        ("bɪrd", "비\u110b\u1165\u11d0\u1103\u119e"),
+        ("kɑr", "\u110f\u1161\u11d0"),
+        ("kɑrd", "\u110f\u1161\u11d0\u1103\u119e"),
+        ("ˈmɔr-nɪŋ", "모\u110b\u1165\u11d0닝"),
+        ("wɔr", "워\u110b\u1165\u11d0"),
+        ("ˈfɑ-ðər", "\u1157\u1161\u1115\u1165\u11d0"),
+        ("faɪr", "\u1157\u1161\u110b\u1175\u11d0"),
     ]
 
     def test_예시(self):
@@ -236,13 +267,38 @@ class RoundTripTest(unittest.TestCase):
         # Issue15 — w·j 합성 중성에도 같은 규칙
         self.assertEqual(hc.decode(hc.encode("wɪk")), ["w", "ɪ", "k"])
         self.assertEqual(hc.decode(hc.encode("wik")), ["w", "i", "k"])
-        self.assertEqual(hc.decode(hc.encode("jʊr")), ["j", "ʊ", "r"])
-        self.assertEqual(hc.decode(hc.encode("jur")), ["j", "u", "r"])
+        self.assertEqual(hc.decode(hc.encode("jʊr")), ["j", "u", "ə", "r"])   # Issue38 — ʊr 은 받침 없는 유 + 어ᇐ
+        self.assertEqual(hc.decode(hc.encode("jur")), ["j", "u", "ə", "r"])
+
+    def test_er_끝소리(self):
+        # Issue38 — 어ᇐ 는 ə r 로 되읽히고 canon 도 r 앞에 ə 를 넣음 · 에어ᇐ 는 ɜr(ힻᇐ)·ɪr 와 겹치지 않음
+        self.assertEqual(hc.decode(hc.encode("er")), ["e", "ə", "r"])
+        self.assertEqual(hc.decode(hc.encode("wer")), ["w", "e", "ə", "r"])
+        self.assertEqual(hc.decode(hc.encode("erd")), ["e", "ə", "r", "d"])
+        for mid in ("er", "wer", "erd", "nɪr", "mɔr", "wɔr", "jɪr", "bɪrd"):
+            self.assertEqual(hc.canon(mid), hc.decode(hc.encode(mid)), mid)
+        self.assertNotEqual(hc.encode("er"), hc.encode("ɜr"))
+        self.assertNotEqual(hc.encode("er"), hc.encode("eə"))   # RP 의 r 없는 square 에어 와 가름
+
+    def test_r_끝소리_합류(self):
+        # Issue37·38 — ɪr·ʊr 은 받침이 없어 긴 모음 ir·ur 과 같은 글자 (GA 에서 r 앞 긴·짧은 대립 없음)
+        self.assertEqual(hc.encode("hɪr"), hc.encode("hir"))
+        self.assertEqual(hc.canon("hɪr"), hc.canon("hir"))
+        self.assertEqual(hc.encode("tʊr"), hc.encode("tur"))
+        self.assertEqual(hc.decode(hc.encode("mɔr")), ["m", "ɔ", "ə", "r"])
+        self.assertEqual(hc.decode(hc.encode("kɑrd")), ["k", "ɑ", "r", "d"])   # ɑr 은 받침
+        # Issue38 — V+ər 두 음절과 V+r 은 같은 글자·같은 음소열 (seer/sear · gnawer/nor — GA 에서 거의 같은 발음)
+        self.assertEqual(hc.encode("ˈsi-ər"), hc.encode("sɪr"))
+        self.assertEqual(hc.canon("ˈsi-ər"), hc.canon("sɪr"))
+        self.assertEqual(hc.canon("ˈnɔ-ər"), hc.canon("nɔr"))
+        # ɪ 의 다른 끝소리는 받침 그대로 (ship 싶)
+        self.assertNotEqual(hc.encode("ʃɪp"), hc.encode("ʃip"))
 
     def test_w_합성_ɔ_는_ə_와_같은_ᅯ(self):
-        # Issue15 — 옛 ᅿ 폐기, war = were (알려진 한계)
-        self.assertEqual(hc.encode("wɔr"), hc.encode("wɜr"))
-        self.assertEqual(hc.canon("wɔr"), hc.canon("wɜr"))
+        # Issue15 — 옛 ᅿ 폐기 · Issue38 — war 워어ᇐ / were 워ᇐ 로 글자도 되읽기도 갈림
+        self.assertEqual(hc.encode("wɔn"), hc.encode("wən"))
+        self.assertNotEqual(hc.encode("wɔr"), hc.encode("wɜr"))
+        self.assertNotEqual(hc.canon("wɔr"), hc.canon("wɜr"))
 
     def test_알려진_한계_열린_음절(self):
         # Issue14 — 끝소리가 없으면 i/ɪ 를 못 가름 (city 시티)
